@@ -1,0 +1,451 @@
+Employee_ID,Full_Name,Gender,Age,Education,Department,Designation,City,Work_Mode,Experience_Years,Years_Since_Promotion,Salary_Band,Annual_CTC_INR,Basic_Pay_INR,HRA_INR,Performance_Bonus_INR,Monthly_Gross_INR,Performance_Rating,Attrition
+HR-3001,Karthik Kulkarni,Male,29,MBA,Finance & Audit,Internal Auditor,Hyderabad,Remote,4.6,4,Band 2 (₹7L – ₹13L),1133000.0,509850.0,203940.0,135960.0,94416.67,3,Yes
+HR-3002,Komal Verma,Female,28,Post-Graduate,Sales & Revenue,Regional Manager,Pune,Onsite,3.4,2,Band 2 (₹7L – ₹13L),1065000.0,479250.0,191700.0,159750.0,88750.0,3,No
+HR-3003,Sakshi Sharma,Female,24,Graduate,Engineering & IT,Senior Developer,Mumbai,Hybrid,1.8,1,Band 2 (₹7L – ₹13L),1274000.0,573300.0,229320.0,63700.0,106166.67,2,No
+HR-3004,Ananya Chopra,Female,23,Graduate,Engineering & IT,Cloud Architect,Bengaluru,Hybrid,1.2,1,Band 2 (₹7L – ₹13L),1193000.0,536850.0,214740.0,143160.0,99416.67,5,No
+HR-3005,Komal Bansal,Female,31,B.Tech / M.Tech,Engineering & IT,QA Engineer,Delhi NCR,Hybrid,6.5,2,Band 3 (₹13L – ₹20L),1758000.0,791100.0,316440.0,87900.0,146500.0,5,No
+HR-3006,Riya Iyer,Female,37,Post-Graduate,Sales & Revenue,Business Dev Lead,Mumbai,Hybrid,13.9,1,Band 3 (₹13L – ₹20L),1744000.0,784800.0,313920.0,209280.0,145333.33,2,Yes
+HR-3007,Yash Rao,Male,26,Graduate,Operations & Logistics,Procurement Lead,Bengaluru,Remote,0.7,0,Band 2 (₹7L – ₹13L),737000.0,331650.0,132660.0,110550.0,61416.67,4,No
+HR-3008,Karthik Iyer,Male,26,Graduate,Customer Success,Client Onboarding Spec,Mumbai,Hybrid,0.5,0,Band 1 (< ₹7L),549000.0,247050.0,98820.0,43920.0,45750.0,4,No
+HR-3009,Nikhil Kulkarni,Male,27,Graduate,Operations & Logistics,Supply Chain Exec,Hyderabad,Onsite,1.1,1,Band 1 (< ₹7L),665000.0,299250.0,119700.0,53200.0,55416.67,4,No
+HR-3010,Karthik Rao,Male,26,Post-Graduate,Operations & Logistics,Operations Analyst,Hyderabad,Remote,1.2,0,Band 1 (< ₹7L),698000.0,314100.0,125640.0,104700.0,58166.67,4,Yes
+HR-3011,Swati Bansal,Female,30,Post-Graduate,Sales & Revenue,Sales Executive,Delhi NCR,Hybrid,4.5,3,Band 2 (₹7L – ₹13L),1007000.0,453150.0,181260.0,80560.0,83916.67,5,No
+HR-3012,Ananya Verma,Female,31,Graduate,Sales & Revenue,Sales Executive,Mumbai,Onsite,8.1,0,Band 3 (₹13L – ₹20L),1425000.0,641250.0,256500.0,171000.0,118750.0,3,No
+HR-3013,Priya Kulkarni,Female,25,B.Tech / M.Tech,Finance & Audit,Senior Accountant,Pune,Onsite,2.2,2,Band 2 (₹7L – ₹13L),1117000.0,502650.0,201060.0,89360.0,93083.33,4,No
+HR-3014,Vikram Iyer,Male,32,Post-Graduate,Finance & Audit,Senior Accountant,Bengaluru,Onsite,10.1,4,Band 3 (₹13L – ₹20L),1538000.0,692100.0,276840.0,123040.0,128166.67,3,No
+HR-3015,Pallavi Bansal,Female,26,Graduate,Human Resources,Talent Acquisition Lead,Hyderabad,Onsite,3.6,3,Band 2 (₹7L – ₹13L),822000.0,369900.0,147960.0,123300.0,68500.0,5,No
+HR-3016,Swati Patel,Female,24,Graduate,Engineering & IT,Software Engineer,Hyderabad,Remote,2.5,1,Band 3 (₹13L – ₹20L),1434000.0,645300.0,258120.0,172080.0,119500.0,3,No
+HR-3017,Aditya Singh,Male,26,MBA,Sales & Revenue,Regional Manager,Bengaluru,Hybrid,2.1,1,Band 2 (₹7L – ₹13L),846000.0,380700.0,152280.0,42300.0,70500.0,3,No
+HR-3018,Kunal Reddy,Male,26,B.Tech / M.Tech,Finance & Audit,Financial Analyst,Pune,Remote,0.6,0,Band 2 (₹7L – ₹13L),844000.0,379800.0,151920.0,67520.0,70333.33,4,Yes
+HR-3019,Kunal Sinha,Male,33,Graduate,Human Resources,HR Generalist,Delhi NCR,Hybrid,6.6,3,Band 2 (₹7L – ₹13L),1042000.0,468900.0,187560.0,83360.0,86833.33,2,No
+HR-3020,Harsh Joshi,Male,31,Graduate,Finance & Audit,Financial Analyst,Bengaluru,Hybrid,4.3,0,Band 2 (₹7L – ₹13L),1286000.0,578700.0,231480.0,192900.0,107166.67,3,No
+HR-3021,Vikram Menon,Male,25,Post-Graduate,Finance & Audit,Finance Controller,Pune,Hybrid,2.4,1,Band 2 (₹7L – ₹13L),965000.0,434250.0,173700.0,77200.0,80416.67,3,No
+HR-3022,Pranav Das,Male,32,B.Tech / M.Tech,Operations & Logistics,Supply Chain Exec,Mumbai,Hybrid,5.1,5,Band 2 (₹7L – ₹13L),943000.0,424350.0,169740.0,75440.0,78583.33,4,No
+HR-3023,Ananya Sinha,Female,27,B.Tech / M.Tech,Engineering & IT,Software Engineer,Mumbai,Onsite,3.2,2,Band 2 (₹7L – ₹13L),1247000.0,561150.0,224460.0,62350.0,103916.67,5,No
+HR-3024,Simran Verma,Female,25,Graduate,Customer Success,Client Onboarding Spec,Chennai,Remote,2.7,2,Band 1 (< ₹7L),583000.0,262350.0,104940.0,69960.0,48583.33,4,No
+HR-3025,Harsh Gupta,Male,27,Graduate,Operations & Logistics,Process Manager,Hyderabad,Hybrid,0.6,0,Band 1 (< ₹7L),697000.0,313650.0,125460.0,104550.0,58083.33,4,Yes
+HR-3026,Nandini Nair,Female,24,Post-Graduate,Operations & Logistics,Process Manager,Hyderabad,Onsite,2.2,2,Band 2 (₹7L – ₹13L),826000.0,371700.0,148680.0,41300.0,68833.33,4,No
+HR-3027,Rahul Chopra,Male,32,Graduate,Customer Success,Client Onboarding Spec,Hyderabad,Hybrid,9.4,4,Band 2 (₹7L – ₹13L),929000.0,418050.0,167220.0,111480.0,77416.67,3,No
+HR-3028,Nikhil Kulkarni,Male,27,MBA,Sales & Revenue,Enterprise Account Mgr,Mumbai,Hybrid,4.5,0,Band 2 (₹7L – ₹13L),1141000.0,513450.0,205380.0,91280.0,95083.33,4,No
+HR-3029,Neha Chopra,Female,37,Graduate,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,13.4,3,Band 3 (₹13L – ₹20L),1716000.0,772200.0,308880.0,137280.0,143000.0,4,No
+HR-3030,Rahul Sharma,Male,27,MBA,Sales & Revenue,Sales Executive,Pune,Hybrid,3.2,3,Band 2 (₹7L – ₹13L),966000.0,434700.0,173880.0,115920.0,80500.0,3,No
+HR-3031,Siddharth Nair,Male,27,Post-Graduate,Finance & Audit,Internal Auditor,Hyderabad,Hybrid,4.2,2,Band 2 (₹7L – ₹13L),1151000.0,517950.0,207180.0,57550.0,95916.67,5,No
+HR-3032,Kavita Nair,Female,25,Graduate,Engineering & IT,Senior Developer,Mumbai,Remote,1.4,1,Band 2 (₹7L – ₹13L),1086000.0,488700.0,195480.0,130320.0,90500.0,3,No
+HR-3033,Aarav Kulkarni,Male,23,Graduate,Operations & Logistics,Procurement Lead,Chennai,Onsite,1.2,1,Band 2 (₹7L – ₹13L),706000.0,317700.0,127080.0,105900.0,58833.33,4,No
+HR-3034,Harsh Kulkarni,Male,27,B.Tech / M.Tech,Finance & Audit,Financial Analyst,Chennai,Onsite,3.1,0,Band 2 (₹7L – ₹13L),1215000.0,546750.0,218700.0,145800.0,101250.0,4,No
+HR-3035,Kunal Bansal,Male,37,Graduate,Operations & Logistics,Process Manager,Hyderabad,Hybrid,11.3,5,Band 3 (₹13L – ₹20L),1431000.0,643950.0,257580.0,114480.0,119250.0,3,No
+HR-3036,Rohan Kulkarni,Male,29,MBA,Finance & Audit,Financial Analyst,Chennai,Onsite,3.2,0,Band 2 (₹7L – ₹13L),1103000.0,496350.0,198540.0,132360.0,91916.67,3,No
+HR-3037,Varun Joshi,Male,30,Graduate,Engineering & IT,Data Analyst,Bengaluru,Remote,3.5,2,Band 3 (₹13L – ₹20L),1392000.0,626400.0,250560.0,167040.0,116000.0,4,No
+HR-3038,Siddharth Das,Male,27,B.Tech / M.Tech,Engineering & IT,Software Engineer,Bengaluru,Onsite,5.1,3,Band 3 (₹13L – ₹20L),1511000.0,679950.0,271980.0,120880.0,125916.67,4,No
+HR-3039,Aarav Malhotra,Male,26,B.Tech / M.Tech,Engineering & IT,Data Analyst,Delhi NCR,Hybrid,1.4,1,Band 2 (₹7L – ₹13L),1107000.0,498150.0,199260.0,132840.0,92250.0,5,Yes
+HR-3040,Sneha Menon,Female,35,Post-Graduate,Engineering & IT,Cloud Architect,Delhi NCR,Remote,9.3,3,Band 4 (₹20L+),2039000.0,917550.0,367020.0,244680.0,169916.67,3,No
+HR-3041,Simran Sharma,Female,28,MBA,Finance & Audit,Internal Auditor,Mumbai,Hybrid,1.2,0,Band 2 (₹7L – ₹13L),1018000.0,458100.0,183240.0,152700.0,84833.33,3,No
+HR-3042,Varun Das,Male,35,Graduate,Sales & Revenue,Business Dev Lead,Bengaluru,Remote,8.8,6,Band 3 (₹13L – ₹20L),1471000.0,661950.0,264780.0,73550.0,122583.33,2,No
+HR-3043,Sneha Singh,Female,25,Post-Graduate,Engineering & IT,Senior Developer,Bengaluru,Onsite,3.3,1,Band 3 (₹13L – ₹20L),1333000.0,599850.0,239940.0,159960.0,111083.33,5,No
+HR-3044,Varun Nair,Male,31,B.Tech / M.Tech,Operations & Logistics,Supply Chain Exec,Bengaluru,Hybrid,5.3,0,Band 2 (₹7L – ₹13L),930000.0,418500.0,167400.0,74400.0,77500.0,4,No
+HR-3045,Tanvi Singh,Female,33,Post-Graduate,Customer Success,Client Onboarding Spec,Hyderabad,Remote,10.1,3,Band 2 (₹7L – ₹13L),965000.0,434250.0,173700.0,115800.0,80416.67,4,No
+HR-3046,Pranav Gupta,Male,28,Post-Graduate,Sales & Revenue,Regional Manager,Mumbai,Remote,4.3,2,Band 2 (₹7L – ₹13L),1106000.0,497700.0,199080.0,88480.0,92166.67,5,Yes
+HR-3047,Deepak Patel,Male,35,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Bengaluru,Onsite,12.2,3,Band 3 (₹13L – ₹20L),1598000.0,719100.0,287640.0,127840.0,133166.67,4,No
+HR-3048,Sakshi Sharma,Female,26,B.Tech / M.Tech,Finance & Audit,Senior Accountant,Pune,Onsite,3.2,2,Band 2 (₹7L – ₹13L),1171000.0,526950.0,210780.0,175650.0,97583.33,4,No
+HR-3049,Tanvi Verma,Female,42,Graduate,Engineering & IT,Data Analyst,Delhi NCR,Onsite,16.0,5,Band 4 (₹20L+),2321000.0,1044450.0,417780.0,116050.0,193416.67,2,No
+HR-3050,Pallavi Sinha,Female,23,MBA,Sales & Revenue,Business Dev Lead,Hyderabad,Remote,0.6,0,Band 2 (₹7L – ₹13L),737000.0,331650.0,132660.0,58960.0,61416.67,4,No
+HR-3051,Sneha Joshi,Female,24,B.Tech / M.Tech,Finance & Audit,Financial Analyst,Bengaluru,Remote,2.5,2,Band 2 (₹7L – ₹13L),978000.0,440100.0,176040.0,117360.0,81500.0,3,No
+HR-3052,Nikhil Rao,Male,25,Post-Graduate,Human Resources,HR Generalist,Pune,Hybrid,1.9,1,Band 2 (₹7L – ₹13L),744000.0,334800.0,133920.0,89280.0,62000.0,4,No
+HR-3053,Swati Sinha,Female,27,Graduate,Engineering & IT,Data Analyst,Pune,Hybrid,2.0,0,Band 2 (₹7L – ₹13L),1267000.0,570150.0,228060.0,101360.0,105583.33,5,No
+HR-3054,Nandini Sinha,Female,30,MBA,Engineering & IT,Software Engineer,Mumbai,Remote,7.9,4,Band 3 (₹13L – ₹20L),1942000.0,873900.0,349560.0,155360.0,161833.33,3,No
+HR-3055,Riya Singh,Female,33,Post-Graduate,Operations & Logistics,Supply Chain Exec,Mumbai,Hybrid,9.1,6,Band 2 (₹7L – ₹13L),1252000.0,563400.0,225360.0,100160.0,104333.33,3,No
+HR-3056,Vikram Joshi,Male,26,Graduate,Engineering & IT,Senior Developer,Hyderabad,Hybrid,4.6,3,Band 3 (₹13L – ₹20L),1596000.0,718200.0,287280.0,127680.0,133000.0,3,No
+HR-3057,Yash Joshi,Male,27,Post-Graduate,Engineering & IT,QA Engineer,Mumbai,Remote,1.8,0,Band 3 (₹13L – ₹20L),1390000.0,625500.0,250200.0,69500.0,115833.33,3,No
+HR-3058,Siddharth Chopra,Male,33,B.Tech / M.Tech,Finance & Audit,Finance Controller,Bengaluru,Hybrid,8.8,6,Band 3 (₹13L – ₹20L),1572000.0,707400.0,282960.0,78600.0,131000.0,4,No
+HR-3059,Riya Malhotra,Female,32,B.Tech / M.Tech,Engineering & IT,Software Engineer,Bengaluru,Onsite,6.9,3,Band 3 (₹13L – ₹20L),1624000.0,730800.0,292320.0,81200.0,135333.33,5,No
+HR-3060,Tanvi Mehta,Female,30,Graduate,Operations & Logistics,Operations Analyst,Bengaluru,Remote,6.6,1,Band 2 (₹7L – ₹13L),1061000.0,477450.0,190980.0,84880.0,88416.67,4,No
+HR-3061,Meera Joshi,Female,25,Post-Graduate,Operations & Logistics,Process Manager,Chennai,Onsite,2.7,0,Band 2 (₹7L – ₹13L),782000.0,351900.0,140760.0,93840.0,65166.67,5,No
+HR-3062,Tarun Mehta,Male,28,B.Tech / M.Tech,Operations & Logistics,Supply Chain Exec,Delhi NCR,Onsite,3.2,0,Band 2 (₹7L – ₹13L),809000.0,364050.0,145620.0,97080.0,67416.67,4,No
+HR-3063,Karthik Gupta,Male,38,MBA,Customer Success,Support Team Lead,Hyderabad,Hybrid,12.8,4,Band 2 (₹7L – ₹13L),1063000.0,478350.0,191340.0,127560.0,88583.33,5,No
+HR-3064,Aarav Sinha,Male,26,MBA,Engineering & IT,Senior Developer,Pune,Hybrid,2.1,1,Band 2 (₹7L – ₹13L),1199000.0,539550.0,215820.0,95920.0,99916.67,5,Yes
+HR-3065,Siddharth Reddy,Male,26,MBA,Finance & Audit,Internal Auditor,Chennai,Onsite,1.8,0,Band 2 (₹7L – ₹13L),920000.0,414000.0,165600.0,138000.0,76666.67,4,No
+HR-3066,Vikram Sinha,Male,32,Graduate,Sales & Revenue,Regional Manager,Chennai,Remote,7.0,0,Band 2 (₹7L – ₹13L),1220000.0,549000.0,219600.0,146400.0,101666.67,4,No
+HR-3067,Priya Menon,Female,28,Post-Graduate,Finance & Audit,Internal Auditor,Mumbai,Onsite,2.8,1,Band 2 (₹7L – ₹13L),976000.0,439200.0,175680.0,78080.0,81333.33,4,No
+HR-3068,Ritika Gupta,Female,36,MBA,Engineering & IT,QA Engineer,Delhi NCR,Onsite,9.6,6,Band 4 (₹20L+),2049000.0,922050.0,368820.0,245880.0,170750.0,3,No
+HR-3069,Deepak Malhotra,Male,26,Graduate,Sales & Revenue,Sales Executive,Hyderabad,Hybrid,3.7,0,Band 2 (₹7L – ₹13L),1079000.0,485550.0,194220.0,53950.0,89916.67,5,No
+HR-3070,Priya Singh,Female,23,MBA,Finance & Audit,Internal Auditor,Bengaluru,Remote,0.9,0,Band 2 (₹7L – ₹13L),1003000.0,451350.0,180540.0,50150.0,83583.33,3,No
+HR-3071,Harsh Chopra,Male,28,Graduate,Human Resources,Compensation Specialist,Delhi NCR,Hybrid,1.8,1,Band 2 (₹7L – ₹13L),748000.0,336600.0,134640.0,59840.0,62333.33,3,No
+HR-3072,Rahul Kulkarni,Male,32,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Mumbai,Onsite,8.6,5,Band 3 (₹13L – ₹20L),1303000.0,586350.0,234540.0,156360.0,108583.33,3,No
+HR-3073,Komal Verma,Female,24,B.Tech / M.Tech,Sales & Revenue,Sales Executive,Bengaluru,Hybrid,2.2,0,Band 2 (₹7L – ₹13L),1041000.0,468450.0,187380.0,83280.0,86750.0,3,No
+HR-3074,Varun Nair,Male,28,Graduate,Finance & Audit,Internal Auditor,Bengaluru,Hybrid,1.4,0,Band 2 (₹7L – ₹13L),945000.0,425250.0,170100.0,113400.0,78750.0,3,No
+HR-3075,Komal Rao,Female,25,Post-Graduate,Operations & Logistics,Supply Chain Exec,Delhi NCR,Hybrid,2.6,1,Band 2 (₹7L – ₹13L),743000.0,334350.0,133740.0,89160.0,61916.67,3,No
+HR-3076,Varun Iyer,Male,23,Graduate,Customer Success,Support Associate,Bengaluru,Onsite,0.9,0,Band 1 (< ₹7L),525000.0,236250.0,94500.0,42000.0,43750.0,3,No
+HR-3077,Karthik Kulkarni,Male,28,Post-Graduate,Finance & Audit,Senior Accountant,Mumbai,Remote,2.3,2,Band 2 (₹7L – ₹13L),1115000.0,501750.0,200700.0,167250.0,92916.67,3,No
+HR-3078,Pranav Mehta,Male,39,B.Tech / M.Tech,Customer Success,Support Associate,Mumbai,Hybrid,16.0,2,Band 2 (₹7L – ₹13L),1044000.0,469800.0,187920.0,125280.0,87000.0,5,No
+HR-3079,Manish Malhotra,Male,27,MBA,Engineering & IT,Data Analyst,Hyderabad,Onsite,0.6,0,Band 2 (₹7L – ₹13L),1055000.0,474750.0,189900.0,84400.0,87916.67,4,No
+HR-3080,Meera Joshi,Female,27,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Delhi NCR,Hybrid,1.9,0,Band 2 (₹7L – ₹13L),826000.0,371700.0,148680.0,66080.0,68833.33,4,No
+HR-3081,Priya Rao,Female,23,B.Tech / M.Tech,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Onsite,1.4,0,Band 2 (₹7L – ₹13L),805000.0,362250.0,144900.0,64400.0,67083.33,5,No
+HR-3082,Abhishek Patel,Male,27,B.Tech / M.Tech,Engineering & IT,Data Analyst,Hyderabad,Remote,5.7,2,Band 3 (₹13L – ₹20L),1564000.0,703800.0,281520.0,78200.0,130333.33,5,No
+HR-3083,Simran Reddy,Female,25,Post-Graduate,Customer Success,Support Associate,Mumbai,Hybrid,2.2,0,Band 1 (< ₹7L),606000.0,272700.0,109080.0,90900.0,50500.0,3,No
+HR-3084,Neha Patel,Female,32,Graduate,Sales & Revenue,Enterprise Account Mgr,Mumbai,Onsite,9.1,1,Band 3 (₹13L – ₹20L),1515000.0,681750.0,272700.0,121200.0,126250.0,3,No
+HR-3085,Simran Singh,Female,29,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,2.8,1,Band 2 (₹7L – ₹13L),1004000.0,451800.0,180720.0,50200.0,83666.67,3,No
+HR-3086,Harsh Kulkarni,Male,26,Post-Graduate,Sales & Revenue,Business Dev Lead,Delhi NCR,Hybrid,2.6,0,Band 2 (₹7L – ₹13L),870000.0,391500.0,156600.0,69600.0,72500.0,4,No
+HR-3087,Swati Chopra,Female,29,Post-Graduate,Sales & Revenue,Sales Executive,Chennai,Hybrid,6.4,6,Band 3 (₹13L – ₹20L),1343000.0,604350.0,241740.0,107440.0,111916.67,4,No
+HR-3088,Abhishek Mehta,Male,28,Graduate,Sales & Revenue,Sales Executive,Bengaluru,Onsite,1.7,1,Band 2 (₹7L – ₹13L),867000.0,390150.0,156060.0,104040.0,72250.0,3,No
+HR-3089,Tarun Nair,Male,28,MBA,Engineering & IT,QA Engineer,Chennai,Onsite,4.6,0,Band 3 (₹13L – ₹20L),1461000.0,657450.0,262980.0,73050.0,121750.0,3,No
+HR-3090,Abhishek Kulkarni,Male,29,MBA,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,6.3,4,Band 2 (₹7L – ₹13L),1260000.0,567000.0,226800.0,151200.0,105000.0,2,Yes
+HR-3091,Nandini Patel,Female,28,Graduate,Finance & Audit,Senior Accountant,Mumbai,Onsite,1.1,0,Band 2 (₹7L – ₹13L),1061000.0,477450.0,190980.0,84880.0,88416.67,4,No
+HR-3092,Rohan Chopra,Male,29,Graduate,Human Resources,HR Generalist,Mumbai,Onsite,4.3,3,Band 2 (₹7L – ₹13L),862000.0,387900.0,155160.0,103440.0,71833.33,3,No
+HR-3093,Tanvi Mehta,Female,25,Graduate,Engineering & IT,Data Analyst,Delhi NCR,Hybrid,2.5,1,Band 3 (₹13L – ₹20L),1386000.0,623700.0,249480.0,110880.0,115500.0,3,Yes
+HR-3094,Sneha Das,Female,26,B.Tech / M.Tech,Finance & Audit,Finance Controller,Delhi NCR,Hybrid,3.7,2,Band 2 (₹7L – ₹13L),1226000.0,551700.0,220680.0,98080.0,102166.67,3,No
+HR-3095,Tarun Nair,Male,28,Post-Graduate,Finance & Audit,Internal Auditor,Mumbai,Hybrid,3.0,0,Band 2 (₹7L – ₹13L),1135000.0,510750.0,204300.0,90800.0,94583.33,4,No
+HR-3096,Simran Das,Female,28,MBA,Engineering & IT,Data Analyst,Mumbai,Hybrid,2.5,1,Band 2 (₹7L – ₹13L),1176000.0,529200.0,211680.0,176400.0,98000.0,4,No
+HR-3097,Harsh Das,Male,29,Graduate,Engineering & IT,Senior Developer,Hyderabad,Hybrid,3.3,3,Band 3 (₹13L – ₹20L),1313000.0,590850.0,236340.0,157560.0,109416.67,4,No
+HR-3098,Vikram Kulkarni,Male,38,Post-Graduate,Finance & Audit,Internal Auditor,Delhi NCR,Hybrid,14.2,0,Band 3 (₹13L – ₹20L),1960000.0,882000.0,352800.0,156800.0,163333.33,3,No
+HR-3099,Meera Patel,Female,27,B.Tech / M.Tech,Engineering & IT,Software Engineer,Hyderabad,Onsite,1.3,0,Band 2 (₹7L – ₹13L),1156000.0,520200.0,208080.0,92480.0,96333.33,4,No
+HR-3100,Meera Nair,Female,27,Graduate,Human Resources,HR Generalist,Bengaluru,Remote,2.5,0,Band 2 (₹7L – ₹13L),841000.0,378450.0,151380.0,100920.0,70083.33,2,No
+HR-3101,Pooja Verma,Female,27,B.Tech / M.Tech,Customer Success,Support Associate,Bengaluru,Onsite,4.4,3,Band 1 (< ₹7L),657000.0,295650.0,118260.0,52560.0,54750.0,4,No
+HR-3102,Ananya Verma,Female,26,MBA,Engineering & IT,Cloud Architect,Mumbai,Onsite,2.7,2,Band 3 (₹13L – ₹20L),1487000.0,669150.0,267660.0,74350.0,123916.67,5,No
+HR-3103,Neha Kulkarni,Female,31,Post-Graduate,Sales & Revenue,Business Dev Lead,Hyderabad,Hybrid,8.3,6,Band 2 (₹7L – ₹13L),1294000.0,582300.0,232920.0,155280.0,107833.33,2,No
+HR-3104,Varun Patel,Male,29,Graduate,Finance & Audit,Finance Controller,Delhi NCR,Hybrid,2.8,0,Band 2 (₹7L – ₹13L),1187000.0,534150.0,213660.0,59350.0,98916.67,5,No
+HR-3105,Ananya Singh,Female,28,Graduate,Engineering & IT,Data Analyst,Delhi NCR,Hybrid,5.0,2,Band 3 (₹13L – ₹20L),1699000.0,764550.0,305820.0,84950.0,141583.33,5,No
+HR-3106,Gaurav Sharma,Male,36,Post-Graduate,Finance & Audit,Senior Accountant,Delhi NCR,Remote,9.3,3,Band 3 (₹13L – ₹20L),1466000.0,659700.0,263880.0,175920.0,122166.67,2,No
+HR-3107,Sneha Verma,Female,28,B.Tech / M.Tech,Human Resources,HRBP,Bengaluru,Hybrid,5.8,0,Band 2 (₹7L – ₹13L),969000.0,436050.0,174420.0,116280.0,80750.0,2,Yes
+HR-3108,Siddharth Menon,Male,27,Graduate,Human Resources,Talent Acquisition Lead,Bengaluru,Hybrid,5.1,5,Band 2 (₹7L – ₹13L),955000.0,429750.0,171900.0,76400.0,79583.33,4,No
+HR-3109,Gaurav Menon,Male,31,MBA,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,8.9,6,Band 3 (₹13L – ₹20L),1449000.0,652050.0,260820.0,173880.0,120750.0,3,No
+HR-3110,Pallavi Mehta,Female,25,Graduate,Engineering & IT,Data Analyst,Chennai,Onsite,3.0,0,Band 2 (₹7L – ₹13L),1292000.0,581400.0,232560.0,193800.0,107666.67,3,No
+HR-3111,Swati Reddy,Female,27,Post-Graduate,Operations & Logistics,Procurement Lead,Bengaluru,Hybrid,3.7,3,Band 2 (₹7L – ₹13L),923000.0,415350.0,166140.0,73840.0,76916.67,4,No
+HR-3112,Nikhil Iyer,Male,31,B.Tech / M.Tech,Operations & Logistics,Operations Analyst,Hyderabad,Remote,6.6,3,Band 2 (₹7L – ₹13L),1060000.0,477000.0,190800.0,159000.0,88333.33,5,No
+HR-3113,Shreya Menon,Female,28,Graduate,Human Resources,Compensation Specialist,Mumbai,Hybrid,6.2,6,Band 2 (₹7L – ₹13L),1047000.0,471150.0,188460.0,52350.0,87250.0,4,No
+HR-3114,Simran Sharma,Female,27,MBA,Human Resources,Talent Acquisition Lead,Mumbai,Hybrid,1.3,0,Band 2 (₹7L – ₹13L),705000.0,317250.0,126900.0,56400.0,58750.0,5,No
+HR-3115,Karthik Iyer,Male,25,B.Tech / M.Tech,Sales & Revenue,Sales Executive,Bengaluru,Hybrid,1.6,0,Band 2 (₹7L – ₹13L),974000.0,438300.0,175320.0,146100.0,81166.67,3,No
+HR-3116,Kunal Bansal,Male,29,Graduate,Human Resources,HRBP,Mumbai,Hybrid,3.0,3,Band 2 (₹7L – ₹13L),865000.0,389250.0,155700.0,43250.0,72083.33,4,No
+HR-3117,Rahul Bansal,Male,30,Graduate,Engineering & IT,Data Analyst,Bengaluru,Hybrid,7.6,1,Band 3 (₹13L – ₹20L),1801000.0,810450.0,324180.0,144080.0,150083.33,4,No
+HR-3118,Riya Mehta,Female,30,Post-Graduate,Customer Success,Support Team Lead,Bengaluru,Hybrid,5.2,3,Band 2 (₹7L – ₹13L),761000.0,342450.0,136980.0,60880.0,63416.67,5,No
+HR-3119,Aditya Iyer,Male,30,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Hyderabad,Remote,3.8,3,Band 2 (₹7L – ₹13L),942000.0,423900.0,169560.0,141300.0,78500.0,3,Yes
+HR-3120,Nandini Chopra,Female,37,Post-Graduate,Customer Success,Support Team Lead,Bengaluru,Hybrid,13.4,2,Band 2 (₹7L – ₹13L),1016000.0,457200.0,182880.0,81280.0,84666.67,3,No
+HR-3121,Siddharth Sharma,Male,31,Graduate,Human Resources,Talent Acquisition Lead,Bengaluru,Remote,4.3,1,Band 2 (₹7L – ₹13L),943000.0,424350.0,169740.0,47150.0,78583.33,3,No
+HR-3122,Kunal Menon,Male,25,Post-Graduate,Finance & Audit,Senior Accountant,Mumbai,Onsite,0.8,0,Band 2 (₹7L – ₹13L),897000.0,403650.0,161460.0,71760.0,74750.0,2,No
+HR-3123,Deepak Patel,Male,30,Graduate,Sales & Revenue,Regional Manager,Chennai,Onsite,4.6,3,Band 2 (₹7L – ₹13L),1187000.0,534150.0,213660.0,178050.0,98916.67,4,No
+HR-3124,Pooja Sharma,Female,31,Graduate,Sales & Revenue,Business Dev Lead,Pune,Onsite,6.4,3,Band 2 (₹7L – ₹13L),1140000.0,513000.0,205200.0,136800.0,95000.0,5,No
+HR-3125,Deepak Verma,Male,24,MBA,Finance & Audit,Internal Auditor,Hyderabad,Remote,2.1,0,Band 2 (₹7L – ₹13L),1017000.0,457650.0,183060.0,81360.0,84750.0,4,No
+HR-3126,Komal Mehta,Female,33,B.Tech / M.Tech,Engineering & IT,QA Engineer,Delhi NCR,Hybrid,8.2,4,Band 3 (₹13L – ₹20L),1977000.0,889650.0,355860.0,237240.0,164750.0,3,No
+HR-3127,Gaurav Patel,Male,27,Graduate,Human Resources,HRBP,Hyderabad,Hybrid,0.7,0,Band 2 (₹7L – ₹13L),703000.0,316350.0,126540.0,56240.0,58583.33,4,No
+HR-3128,Tarun Kulkarni,Male,32,Post-Graduate,Human Resources,Talent Acquisition Lead,Delhi NCR,Onsite,9.0,5,Band 2 (₹7L – ₹13L),1200000.0,540000.0,216000.0,180000.0,100000.0,2,No
+HR-3129,Tarun Menon,Male,26,Post-Graduate,Operations & Logistics,Procurement Lead,Chennai,Hybrid,2.7,0,Band 2 (₹7L – ₹13L),899000.0,404550.0,161820.0,44950.0,74916.67,4,No
+HR-3130,Sakshi Iyer,Female,33,Graduate,Finance & Audit,Senior Accountant,Pune,Onsite,7.1,1,Band 3 (₹13L – ₹20L),1305000.0,587250.0,234900.0,195750.0,108750.0,4,No
+HR-3131,Pallavi Sinha,Female,22,Graduate,Customer Success,Support Team Lead,Pune,Onsite,0.6,0,Band 1 (< ₹7L),595000.0,267750.0,107100.0,29750.0,49583.33,4,Yes
+HR-3132,Ritika Patel,Female,25,MBA,Operations & Logistics,Procurement Lead,Hyderabad,Onsite,0.8,0,Band 2 (₹7L – ₹13L),700000.0,315000.0,126000.0,105000.0,58333.33,5,No
+HR-3133,Vikram Nair,Male,27,Graduate,Operations & Logistics,Procurement Lead,Mumbai,Hybrid,3.1,2,Band 2 (₹7L – ₹13L),894000.0,402300.0,160920.0,71520.0,74500.0,3,No
+HR-3134,Riya Reddy,Female,26,MBA,Customer Success,Client Onboarding Spec,Chennai,Hybrid,1.8,1,Band 1 (< ₹7L),593000.0,266850.0,106740.0,88950.0,49416.67,2,No
+HR-3135,Pranav Singh,Male,25,MBA,Engineering & IT,Software Engineer,Chennai,Remote,1.7,0,Band 2 (₹7L – ₹13L),1271000.0,571950.0,228780.0,190650.0,105916.67,3,No
+HR-3136,Aditya Bansal,Male,25,MBA,Engineering & IT,Software Engineer,Bengaluru,Hybrid,3.0,2,Band 3 (₹13L – ₹20L),1322000.0,594900.0,237960.0,158640.0,110166.67,5,Yes
+HR-3137,Gaurav Malhotra,Male,37,MBA,Operations & Logistics,Supply Chain Exec,Bengaluru,Hybrid,14.0,6,Band 3 (₹13L – ₹20L),1620000.0,729000.0,291600.0,129600.0,135000.0,3,Yes
+HR-3138,Rohan Malhotra,Male,23,MBA,Human Resources,HRBP,Delhi NCR,Remote,1.0,1,Band 2 (₹7L – ₹13L),758000.0,341100.0,136440.0,90960.0,63166.67,3,No
+HR-3139,Shreya Mehta,Female,26,B.Tech / M.Tech,Operations & Logistics,Operations Analyst,Delhi NCR,Onsite,1.8,0,Band 2 (₹7L – ₹13L),775000.0,348750.0,139500.0,62000.0,64583.33,3,No
+HR-3140,Harsh Singh,Male,24,B.Tech / M.Tech,Sales & Revenue,Business Dev Lead,Bengaluru,Onsite,0.6,0,Band 2 (₹7L – ₹13L),738000.0,332100.0,132840.0,88560.0,61500.0,3,No
+HR-3141,Pranav Sinha,Male,38,Graduate,Customer Success,Client Onboarding Spec,Mumbai,Hybrid,16.0,3,Band 2 (₹7L – ₹13L),1051000.0,472950.0,189180.0,84080.0,87583.33,4,No
+HR-3142,Pranav Sharma,Male,28,Graduate,Engineering & IT,Software Engineer,Mumbai,Remote,3.9,3,Band 3 (₹13L – ₹20L),1411000.0,634950.0,253980.0,112880.0,117583.33,3,No
+HR-3143,Rohan Verma,Male,28,Graduate,Human Resources,HR Generalist,Mumbai,Remote,5.4,0,Band 2 (₹7L – ₹13L),952000.0,428400.0,171360.0,47600.0,79333.33,4,No
+HR-3144,Karthik Gupta,Male,33,Graduate,Engineering & IT,Data Analyst,Bengaluru,Hybrid,7.9,1,Band 3 (₹13L – ₹20L),1723000.0,775350.0,310140.0,137840.0,143583.33,4,No
+HR-3145,Aditya Nair,Male,26,Post-Graduate,Finance & Audit,Senior Accountant,Hyderabad,Hybrid,3.0,2,Band 2 (₹7L – ₹13L),1138000.0,512100.0,204840.0,136560.0,94833.33,4,No
+HR-3146,Ananya Gupta,Female,33,Graduate,Operations & Logistics,Procurement Lead,Chennai,Hybrid,6.5,1,Band 2 (₹7L – ₹13L),1130000.0,508500.0,203400.0,90400.0,94166.67,2,No
+HR-3147,Siddharth Patel,Male,32,B.Tech / M.Tech,Sales & Revenue,Business Dev Lead,Mumbai,Hybrid,6.3,2,Band 3 (₹13L – ₹20L),1339000.0,602550.0,241020.0,66950.0,111583.33,4,No
+HR-3148,Priya Chopra,Female,28,Graduate,Operations & Logistics,Process Manager,Bengaluru,Hybrid,1.1,1,Band 2 (₹7L – ₹13L),763000.0,343350.0,137340.0,61040.0,63583.33,2,No
+HR-3149,Rohan Sharma,Male,25,Post-Graduate,Human Resources,HRBP,Bengaluru,Hybrid,2.1,0,Band 2 (₹7L – ₹13L),798000.0,359100.0,143640.0,95760.0,66500.0,5,No
+HR-3150,Tanvi Reddy,Female,30,Post-Graduate,Operations & Logistics,Procurement Lead,Chennai,Hybrid,6.0,4,Band 2 (₹7L – ₹13L),1092000.0,491400.0,196560.0,131040.0,91000.0,4,No
+HR-3151,Neha Iyer,Female,23,MBA,Engineering & IT,QA Engineer,Mumbai,Hybrid,1.4,1,Band 2 (₹7L – ₹13L),1115000.0,501750.0,200700.0,167250.0,92916.67,4,No
+HR-3152,Tanvi Rao,Female,30,MBA,Engineering & IT,Cloud Architect,Mumbai,Hybrid,8.2,0,Band 3 (₹13L – ₹20L),1810000.0,814500.0,325800.0,144800.0,150833.33,4,No
+HR-3153,Tarun Das,Male,23,Graduate,Engineering & IT,Cloud Architect,Delhi NCR,Onsite,1.1,0,Band 2 (₹7L – ₹13L),1234000.0,555300.0,222120.0,61700.0,102833.33,4,No
+HR-3154,Nikhil Menon,Male,26,Post-Graduate,Sales & Revenue,Business Dev Lead,Chennai,Hybrid,1.5,1,Band 2 (₹7L – ₹13L),943000.0,424350.0,169740.0,113160.0,78583.33,5,No
+HR-3155,Neha Chopra,Female,23,Graduate,Sales & Revenue,Regional Manager,Bengaluru,Remote,1.7,1,Band 2 (₹7L – ₹13L),833000.0,374850.0,149940.0,41650.0,69416.67,4,No
+HR-3156,Neha Sharma,Female,32,B.Tech / M.Tech,Operations & Logistics,Supply Chain Exec,Chennai,Hybrid,8.2,4,Band 2 (₹7L – ₹13L),1201000.0,540450.0,216180.0,96080.0,100083.33,4,Yes
+HR-3157,Rohan Bansal,Male,25,MBA,Sales & Revenue,Enterprise Account Mgr,Chennai,Hybrid,1.9,1,Band 2 (₹7L – ₹13L),852000.0,383400.0,153360.0,127800.0,71000.0,4,No
+HR-3158,Aditya Kulkarni,Male,28,MBA,Sales & Revenue,Sales Executive,Delhi NCR,Hybrid,3.7,2,Band 2 (₹7L – ₹13L),1047000.0,471150.0,188460.0,83760.0,87250.0,4,No
+HR-3159,Aarav Patel,Male,30,Post-Graduate,Operations & Logistics,Operations Analyst,Delhi NCR,Remote,3.1,3,Band 2 (₹7L – ₹13L),894000.0,402300.0,160920.0,71520.0,74500.0,4,No
+HR-3160,Neha Joshi,Female,30,Post-Graduate,Customer Success,Client Onboarding Spec,Bengaluru,Hybrid,6.3,6,Band 2 (₹7L – ₹13L),821000.0,369450.0,147780.0,123150.0,68416.67,4,No
+HR-3161,Priya Joshi,Female,28,Graduate,Operations & Logistics,Process Manager,Mumbai,Hybrid,6.5,5,Band 2 (₹7L – ₹13L),1087000.0,489150.0,195660.0,86960.0,90583.33,4,Yes
+HR-3162,Pranav Sharma,Male,27,MBA,Engineering & IT,Cloud Architect,Delhi NCR,Hybrid,2.8,0,Band 3 (₹13L – ₹20L),1437000.0,646650.0,258660.0,215550.0,119750.0,4,Yes
+HR-3163,Sakshi Chopra,Female,32,Graduate,Operations & Logistics,Operations Analyst,Pune,Hybrid,5.2,0,Band 2 (₹7L – ₹13L),1016000.0,457200.0,182880.0,152400.0,84666.67,3,Yes
+HR-3164,Aarav Gupta,Male,29,Graduate,Operations & Logistics,Supply Chain Exec,Mumbai,Remote,2.1,2,Band 2 (₹7L – ₹13L),870000.0,391500.0,156600.0,69600.0,72500.0,3,No
+HR-3165,Varun Reddy,Male,34,Graduate,Sales & Revenue,Regional Manager,Pune,Hybrid,7.2,3,Band 2 (₹7L – ₹13L),1217000.0,547650.0,219060.0,182550.0,101416.67,4,No
+HR-3166,Pallavi Rao,Female,22,Graduate,Engineering & IT,Cloud Architect,Hyderabad,Hybrid,0.7,0,Band 2 (₹7L – ₹13L),1075000.0,483750.0,193500.0,86000.0,89583.33,3,No
+HR-3167,Kavita Nair,Female,30,Graduate,Human Resources,Compensation Specialist,Delhi NCR,Remote,7.6,0,Band 2 (₹7L – ₹13L),1123000.0,505350.0,202140.0,134760.0,93583.33,5,No
+HR-3168,Ananya Singh,Female,25,B.Tech / M.Tech,Operations & Logistics,Process Manager,Pune,Hybrid,1.9,0,Band 2 (₹7L – ₹13L),842000.0,378900.0,151560.0,126300.0,70166.67,4,No
+HR-3169,Divya Bansal,Female,42,Graduate,Engineering & IT,Data Analyst,Pune,Remote,16.0,5,Band 4 (₹20L+),2491000.0,1120950.0,448380.0,298920.0,207583.33,4,No
+HR-3170,Abhishek Chopra,Male,29,Post-Graduate,Sales & Revenue,Business Dev Lead,Hyderabad,Remote,7.5,2,Band 3 (₹13L – ₹20L),1404000.0,631800.0,252720.0,112320.0,117000.0,4,No
+HR-3171,Pooja Menon,Female,31,Post-Graduate,Customer Success,Support Team Lead,Delhi NCR,Remote,8.1,4,Band 2 (₹7L – ₹13L),801000.0,360450.0,144180.0,64080.0,66750.0,4,No
+HR-3172,Sneha Iyer,Female,29,MBA,Sales & Revenue,Regional Manager,Delhi NCR,Remote,3.1,3,Band 2 (₹7L – ₹13L),1059000.0,476550.0,190620.0,84720.0,88250.0,3,Yes
+HR-3173,Sakshi Sinha,Female,27,Graduate,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Hybrid,1.3,0,Band 2 (₹7L – ₹13L),781000.0,351450.0,140580.0,62480.0,65083.33,4,No
+HR-3174,Pooja Das,Female,25,B.Tech / M.Tech,Engineering & IT,Senior Developer,Delhi NCR,Hybrid,2.2,0,Band 3 (₹13L – ₹20L),1419000.0,638550.0,255420.0,70950.0,118250.0,3,No
+HR-3175,Vikram Kulkarni,Male,24,Post-Graduate,Human Resources,Compensation Specialist,Mumbai,Hybrid,2.2,1,Band 2 (₹7L – ₹13L),811000.0,364950.0,145980.0,64880.0,67583.33,4,No
+HR-3176,Harsh Rao,Male,30,Post-Graduate,Engineering & IT,Data Analyst,Chennai,Hybrid,5.4,5,Band 3 (₹13L – ₹20L),1541000.0,693450.0,277380.0,123280.0,128416.67,4,No
+HR-3177,Rohan Malhotra,Male,24,Post-Graduate,Finance & Audit,Internal Auditor,Bengaluru,Hybrid,1.1,0,Band 2 (₹7L – ₹13L),950000.0,427500.0,171000.0,76000.0,79166.67,5,Yes
+HR-3178,Vikram Reddy,Male,25,B.Tech / M.Tech,Sales & Revenue,Sales Executive,Chennai,Hybrid,0.9,0,Band 2 (₹7L – ₹13L),939000.0,422550.0,169020.0,75120.0,78250.0,3,No
+HR-3179,Rohan Kulkarni,Male,24,Graduate,Human Resources,Talent Acquisition Lead,Bengaluru,Remote,2.3,2,Band 2 (₹7L – ₹13L),734000.0,330300.0,132120.0,58720.0,61166.67,3,No
+HR-3180,Kunal Nair,Male,28,B.Tech / M.Tech,Sales & Revenue,Business Dev Lead,Delhi NCR,Hybrid,4.4,0,Band 2 (₹7L – ₹13L),1089000.0,490050.0,196020.0,54450.0,90750.0,4,Yes
+HR-3181,Aditya Singh,Male,26,B.Tech / M.Tech,Finance & Audit,Senior Accountant,Hyderabad,Onsite,2.3,0,Band 2 (₹7L – ₹13L),981000.0,441450.0,176580.0,117720.0,81750.0,3,No
+HR-3182,Sneha Bansal,Female,29,Post-Graduate,Engineering & IT,Cloud Architect,Mumbai,Remote,6.4,6,Band 3 (₹13L – ₹20L),1575000.0,708750.0,283500.0,126000.0,131250.0,3,No
+HR-3183,Ritika Gupta,Female,28,Post-Graduate,Engineering & IT,QA Engineer,Bengaluru,Onsite,3.2,1,Band 3 (₹13L – ₹20L),1332000.0,599400.0,239760.0,106560.0,111000.0,2,No
+HR-3184,Shreya Singh,Female,28,Graduate,Sales & Revenue,Regional Manager,Pune,Hybrid,5.1,1,Band 2 (₹7L – ₹13L),1209000.0,544050.0,217620.0,145080.0,100750.0,4,No
+HR-3185,Varun Gupta,Male,30,Graduate,Human Resources,HR Generalist,Hyderabad,Hybrid,6.7,1,Band 2 (₹7L – ₹13L),1009000.0,454050.0,181620.0,50450.0,84083.33,5,Yes
+HR-3186,Shreya Kulkarni,Female,31,MBA,Customer Success,Client Onboarding Spec,Bengaluru,Hybrid,7.1,1,Band 2 (₹7L – ₹13L),761000.0,342450.0,136980.0,38050.0,63416.67,4,No
+HR-3187,Manish Iyer,Male,32,Post-Graduate,Sales & Revenue,Regional Manager,Pune,Hybrid,7.1,3,Band 2 (₹7L – ₹13L),1246000.0,560700.0,224280.0,62300.0,103833.33,3,No
+HR-3188,Siddharth Singh,Male,36,Graduate,Finance & Audit,Finance Controller,Delhi NCR,Onsite,11.0,2,Band 3 (₹13L – ₹20L),1779000.0,800550.0,320220.0,88950.0,148250.0,5,No
+HR-3189,Rahul Verma,Male,33,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Hyderabad,Onsite,9.0,0,Band 3 (₹13L – ₹20L),1450000.0,652500.0,261000.0,217500.0,120833.33,4,No
+HR-3190,Pooja Gupta,Female,27,Graduate,Sales & Revenue,Regional Manager,Hyderabad,Hybrid,4.4,0,Band 2 (₹7L – ₹13L),1165000.0,524250.0,209700.0,58250.0,97083.33,5,No
+HR-3191,Aarav Iyer,Male,24,Graduate,Operations & Logistics,Supply Chain Exec,Delhi NCR,Onsite,0.9,0,Band 2 (₹7L – ₹13L),780000.0,351000.0,140400.0,117000.0,65000.0,4,No
+HR-3192,Kavita Patel,Female,42,MBA,Sales & Revenue,Enterprise Account Mgr,Hyderabad,Hybrid,15.9,1,Band 3 (₹13L – ₹20L),1746000.0,785700.0,314280.0,261900.0,145500.0,4,No
+HR-3193,Tarun Sinha,Male,26,Post-Graduate,Sales & Revenue,Sales Executive,Bengaluru,Remote,4.4,2,Band 2 (₹7L – ₹13L),1065000.0,479250.0,191700.0,127800.0,88750.0,3,No
+HR-3194,Karthik Das,Male,30,Graduate,Engineering & IT,Cloud Architect,Hyderabad,Onsite,4.4,0,Band 3 (₹13L – ₹20L),1434000.0,645300.0,258120.0,114720.0,119500.0,5,No
+HR-3195,Karthik Iyer,Male,23,B.Tech / M.Tech,Engineering & IT,Data Analyst,Bengaluru,Hybrid,0.8,0,Band 2 (₹7L – ₹13L),1066000.0,479700.0,191880.0,127920.0,88833.33,3,No
+HR-3196,Aarav Verma,Male,24,Graduate,Operations & Logistics,Procurement Lead,Bengaluru,Hybrid,0.8,0,Band 2 (₹7L – ₹13L),770000.0,346500.0,138600.0,38500.0,64166.67,5,No
+HR-3197,Aditya Rao,Male,27,MBA,Human Resources,Compensation Specialist,Mumbai,Hybrid,4.7,2,Band 2 (₹7L – ₹13L),927000.0,417150.0,166860.0,46350.0,77250.0,4,No
+HR-3198,Sakshi Sharma,Female,32,Post-Graduate,Engineering & IT,QA Engineer,Bengaluru,Onsite,7.6,4,Band 3 (₹13L – ₹20L),1871000.0,841950.0,336780.0,224520.0,155916.67,4,No
+HR-3199,Yash Sinha,Male,25,MBA,Finance & Audit,Internal Auditor,Bengaluru,Onsite,1.4,1,Band 2 (₹7L – ₹13L),1074000.0,483300.0,193320.0,53700.0,89500.0,4,No
+HR-3200,Rohan Iyer,Male,27,Post-Graduate,Engineering & IT,Software Engineer,Bengaluru,Hybrid,0.9,0,Band 2 (₹7L – ₹13L),1157000.0,520650.0,208260.0,173550.0,96416.67,4,No
+HR-3201,Ananya Chopra,Female,32,Graduate,Engineering & IT,QA Engineer,Mumbai,Hybrid,10.3,4,Band 4 (₹20L+),2063000.0,928350.0,371340.0,103150.0,171916.67,3,No
+HR-3202,Kavita Das,Female,25,Graduate,Operations & Logistics,Operations Analyst,Bengaluru,Hybrid,1.2,0,Band 2 (₹7L – ₹13L),795000.0,357750.0,143100.0,95400.0,66250.0,3,No
+HR-3203,Yash Patel,Male,25,Post-Graduate,Finance & Audit,Finance Controller,Mumbai,Onsite,1.3,0,Band 2 (₹7L – ₹13L),1060000.0,477000.0,190800.0,159000.0,88333.33,4,No
+HR-3204,Harsh Verma,Male,25,Post-Graduate,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,3.0,2,Band 2 (₹7L – ₹13L),989000.0,445050.0,178020.0,118680.0,82416.67,3,No
+HR-3205,Ritika Joshi,Female,35,MBA,Engineering & IT,QA Engineer,Bengaluru,Onsite,8.7,2,Band 3 (₹13L – ₹20L),1866000.0,839700.0,335880.0,149280.0,155500.0,5,No
+HR-3206,Rahul Iyer,Male,30,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Hyderabad,Remote,6.6,5,Band 2 (₹7L – ₹13L),1180000.0,531000.0,212400.0,177000.0,98333.33,4,No
+HR-3207,Tarun Malhotra,Male,27,B.Tech / M.Tech,Engineering & IT,QA Engineer,Chennai,Onsite,2.1,1,Band 3 (₹13L – ₹20L),1314000.0,591300.0,236520.0,105120.0,109500.0,4,No
+HR-3208,Priya Iyer,Female,29,MBA,Customer Success,Support Team Lead,Bengaluru,Hybrid,2.0,0,Band 1 (< ₹7L),544000.0,244800.0,97920.0,43520.0,45333.33,4,No
+HR-3209,Simran Das,Female,22,Post-Graduate,Sales & Revenue,Sales Executive,Bengaluru,Remote,0.6,0,Band 2 (₹7L – ₹13L),892000.0,401400.0,160560.0,71360.0,74333.33,4,No
+HR-3210,Rohan Sinha,Male,33,Post-Graduate,Engineering & IT,QA Engineer,Pune,Remote,8.3,5,Band 3 (₹13L – ₹20L),1848000.0,831600.0,332640.0,277200.0,154000.0,5,No
+HR-3211,Harsh Verma,Male,27,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Bengaluru,Onsite,1.6,1,Band 2 (₹7L – ₹13L),897000.0,403650.0,161460.0,71760.0,74750.0,3,No
+HR-3212,Aditya Sinha,Male,25,Post-Graduate,Operations & Logistics,Procurement Lead,Pune,Remote,3.8,2,Band 2 (₹7L – ₹13L),960000.0,432000.0,172800.0,144000.0,80000.0,4,No
+HR-3213,Ananya Sinha,Female,26,MBA,Sales & Revenue,Regional Manager,Bengaluru,Onsite,2.3,1,Band 2 (₹7L – ₹13L),1045000.0,470250.0,188100.0,125400.0,87083.33,4,No
+HR-3214,Harsh Menon,Male,27,Graduate,Customer Success,Support Team Lead,Chennai,Hybrid,3.0,2,Band 1 (< ₹7L),619000.0,278550.0,111420.0,49520.0,51583.33,5,No
+HR-3215,Meera Malhotra,Female,27,Graduate,Operations & Logistics,Operations Analyst,Delhi NCR,Hybrid,1.3,0,Band 2 (₹7L – ₹13L),840000.0,378000.0,151200.0,100800.0,70000.0,4,No
+HR-3216,Abhishek Das,Male,26,Graduate,Operations & Logistics,Supply Chain Exec,Mumbai,Onsite,2.2,0,Band 2 (₹7L – ₹13L),748000.0,336600.0,134640.0,59840.0,62333.33,4,No
+HR-3217,Karthik Malhotra,Male,29,Graduate,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,6.2,2,Band 2 (₹7L – ₹13L),1215000.0,546750.0,218700.0,97200.0,101250.0,5,No
+HR-3218,Ananya Rao,Female,29,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Mumbai,Onsite,2.7,1,Band 2 (₹7L – ₹13L),1031000.0,463950.0,185580.0,82480.0,85916.67,3,No
+HR-3219,Priya Joshi,Female,34,Graduate,Sales & Revenue,Business Dev Lead,Mumbai,Onsite,9.8,0,Band 3 (₹13L – ₹20L),1444000.0,649800.0,259920.0,115520.0,120333.33,4,No
+HR-3220,Aarav Kulkarni,Male,27,Graduate,Finance & Audit,Finance Controller,Mumbai,Hybrid,2.1,1,Band 2 (₹7L – ₹13L),977000.0,439650.0,175860.0,146550.0,81416.67,3,No
+HR-3221,Karthik Chopra,Male,27,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Mumbai,Remote,2.2,1,Band 2 (₹7L – ₹13L),842000.0,378900.0,151560.0,67360.0,70166.67,5,No
+HR-3222,Simran Kulkarni,Female,31,Post-Graduate,Operations & Logistics,Supply Chain Exec,Bengaluru,Hybrid,6.5,0,Band 2 (₹7L – ₹13L),1064000.0,478800.0,191520.0,127680.0,88666.67,4,No
+HR-3223,Nikhil Patel,Male,31,MBA,Engineering & IT,QA Engineer,Pune,Onsite,9.9,0,Band 4 (₹20L+),2061000.0,927450.0,370980.0,103050.0,171750.0,3,No
+HR-3224,Ritika Kulkarni,Female,24,Graduate,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Onsite,1.3,1,Band 2 (₹7L – ₹13L),889000.0,400050.0,160020.0,44450.0,74083.33,3,No
+HR-3225,Ritika Reddy,Female,26,Graduate,Engineering & IT,Data Analyst,Mumbai,Hybrid,4.8,4,Band 3 (₹13L – ₹20L),1521000.0,684450.0,273780.0,182520.0,126750.0,3,No
+HR-3226,Aditya Iyer,Male,28,Post-Graduate,Customer Success,Support Team Lead,Bengaluru,Hybrid,1.6,1,Band 1 (< ₹7L),591000.0,265950.0,106380.0,70920.0,49250.0,3,No
+HR-3227,Priya Chopra,Female,27,Graduate,Finance & Audit,Financial Analyst,Hyderabad,Onsite,5.8,0,Band 3 (₹13L – ₹20L),1325000.0,596250.0,238500.0,106000.0,110416.67,3,No
+HR-3228,Deepak Patel,Male,39,MBA,Operations & Logistics,Supply Chain Exec,Hyderabad,Hybrid,16.0,2,Band 3 (₹13L – ₹20L),1465000.0,659250.0,263700.0,117200.0,122083.33,3,No
+HR-3229,Ritika Nair,Female,24,Graduate,Finance & Audit,Financial Analyst,Bengaluru,Onsite,2.0,0,Band 2 (₹7L – ₹13L),1062000.0,477900.0,191160.0,159300.0,88500.0,4,No
+HR-3230,Sneha Verma,Female,23,Graduate,Operations & Logistics,Process Manager,Mumbai,Hybrid,0.6,0,Band 2 (₹7L – ₹13L),718000.0,323100.0,129240.0,86160.0,59833.33,5,No
+HR-3231,Harsh Kulkarni,Male,32,Graduate,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Onsite,8.5,5,Band 3 (₹13L – ₹20L),1352000.0,608400.0,243360.0,108160.0,112666.67,3,No
+HR-3232,Swati Bansal,Female,23,B.Tech / M.Tech,Finance & Audit,Finance Controller,Bengaluru,Onsite,0.7,0,Band 2 (₹7L – ₹13L),947000.0,426150.0,170460.0,47350.0,78916.67,5,No
+HR-3233,Kunal Gupta,Male,28,Graduate,Finance & Audit,Internal Auditor,Hyderabad,Onsite,3.9,3,Band 2 (₹7L – ₹13L),1271000.0,571950.0,228780.0,101680.0,105916.67,4,Yes
+HR-3234,Manish Menon,Male,25,Post-Graduate,Engineering & IT,QA Engineer,Delhi NCR,Remote,3.4,2,Band 3 (₹13L – ₹20L),1542000.0,693900.0,277560.0,123360.0,128500.0,4,No
+HR-3235,Priya Nair,Female,26,MBA,Human Resources,Talent Acquisition Lead,Delhi NCR,Onsite,1.1,0,Band 2 (₹7L – ₹13L),791000.0,355950.0,142380.0,63280.0,65916.67,4,No
+HR-3236,Abhishek Patel,Male,29,MBA,Human Resources,Compensation Specialist,Mumbai,Onsite,2.5,0,Band 2 (₹7L – ₹13L),801000.0,360450.0,144180.0,120150.0,66750.0,4,No
+HR-3237,Pooja Menon,Female,24,B.Tech / M.Tech,Engineering & IT,Senior Developer,Delhi NCR,Hybrid,1.5,1,Band 2 (₹7L – ₹13L),1213000.0,545850.0,218340.0,60650.0,101083.33,3,No
+HR-3238,Nandini Chopra,Female,25,Post-Graduate,Human Resources,Compensation Specialist,Pune,Remote,1.5,1,Band 2 (₹7L – ₹13L),821000.0,369450.0,147780.0,65680.0,68416.67,5,No
+HR-3239,Ritika Sinha,Female,26,MBA,Human Resources,HR Generalist,Mumbai,Hybrid,4.8,2,Band 2 (₹7L – ₹13L),966000.0,434700.0,173880.0,48300.0,80500.0,5,No
+HR-3240,Varun Menon,Male,26,Graduate,Engineering & IT,Data Analyst,Mumbai,Onsite,4.6,1,Band 3 (₹13L – ₹20L),1583000.0,712350.0,284940.0,189960.0,131916.67,4,No
+HR-3241,Kavita Malhotra,Female,25,Graduate,Engineering & IT,QA Engineer,Bengaluru,Onsite,0.7,0,Band 2 (₹7L – ₹13L),1058000.0,476100.0,190440.0,126960.0,88166.67,4,Yes
+HR-3242,Ritika Iyer,Female,27,MBA,Sales & Revenue,Business Dev Lead,Delhi NCR,Onsite,3.2,0,Band 2 (₹7L – ₹13L),1106000.0,497700.0,199080.0,132720.0,92166.67,2,No
+HR-3243,Meera Menon,Female,29,B.Tech / M.Tech,Engineering & IT,QA Engineer,Delhi NCR,Remote,2.4,2,Band 2 (₹7L – ₹13L),1227000.0,552150.0,220860.0,61350.0,102250.0,3,No
+HR-3244,Pranav Mehta,Male,25,Graduate,Operations & Logistics,Procurement Lead,Mumbai,Hybrid,3.7,0,Band 2 (₹7L – ₹13L),805000.0,362250.0,144900.0,64400.0,67083.33,4,No
+HR-3245,Tarun Mehta,Male,31,MBA,Finance & Audit,Senior Accountant,Bengaluru,Remote,4.2,0,Band 2 (₹7L – ₹13L),1206000.0,542700.0,217080.0,144720.0,100500.0,4,No
+HR-3246,Pranav Patel,Male,28,Graduate,Finance & Audit,Senior Accountant,Delhi NCR,Remote,3.6,1,Band 2 (₹7L – ₹13L),1034000.0,465300.0,186120.0,155100.0,86166.67,5,No
+HR-3247,Abhishek Gupta,Male,28,Graduate,Sales & Revenue,Enterprise Account Mgr,Pune,Hybrid,6.4,4,Band 3 (₹13L – ₹20L),1351000.0,607950.0,243180.0,162120.0,112583.33,4,No
+HR-3248,Yash Verma,Male,26,Graduate,Sales & Revenue,Business Dev Lead,Delhi NCR,Onsite,1.2,1,Band 2 (₹7L – ₹13L),821000.0,369450.0,147780.0,98520.0,68416.67,4,No
+HR-3249,Tarun Joshi,Male,26,Post-Graduate,Sales & Revenue,Regional Manager,Mumbai,Onsite,1.9,1,Band 2 (₹7L – ₹13L),993000.0,446850.0,178740.0,79440.0,82750.0,5,No
+HR-3250,Rohan Das,Male,29,B.Tech / M.Tech,Customer Success,Support Associate,Bengaluru,Onsite,5.3,3,Band 1 (< ₹7L),673000.0,302850.0,121140.0,100950.0,56083.33,4,Yes
+HR-3251,Kavita Das,Female,24,Graduate,Engineering & IT,Software Engineer,Delhi NCR,Hybrid,2.7,1,Band 3 (₹13L – ₹20L),1337000.0,601650.0,240660.0,66850.0,111416.67,3,No
+HR-3252,Ananya Singh,Female,27,Graduate,Human Resources,Talent Acquisition Lead,Hyderabad,Onsite,2.9,2,Band 2 (₹7L – ₹13L),885000.0,398250.0,159300.0,132750.0,73750.0,4,No
+HR-3253,Harsh Menon,Male,25,Graduate,Engineering & IT,Cloud Architect,Hyderabad,Onsite,1.1,0,Band 2 (₹7L – ₹13L),1058000.0,476100.0,190440.0,126960.0,88166.67,5,No
+HR-3254,Harsh Das,Male,30,Graduate,Human Resources,Compensation Specialist,Bengaluru,Onsite,6.7,3,Band 2 (₹7L – ₹13L),1017000.0,457650.0,183060.0,122040.0,84750.0,5,No
+HR-3255,Riya Menon,Female,24,B.Tech / M.Tech,Engineering & IT,Senior Developer,Bengaluru,Remote,0.6,0,Band 2 (₹7L – ₹13L),1090000.0,490500.0,196200.0,87200.0,90833.33,4,No
+HR-3256,Aarav Nair,Male,26,Post-Graduate,Finance & Audit,Senior Accountant,Chennai,Hybrid,1.1,1,Band 2 (₹7L – ₹13L),892000.0,401400.0,160560.0,71360.0,74333.33,3,No
+HR-3257,Riya Singh,Female,36,MBA,Engineering & IT,Cloud Architect,Delhi NCR,Onsite,10.4,3,Band 4 (₹20L+),2106000.0,947700.0,379080.0,105300.0,175500.0,4,Yes
+HR-3258,Manish Reddy,Male,22,Graduate,Engineering & IT,QA Engineer,Hyderabad,Hybrid,0.7,0,Band 2 (₹7L – ₹13L),1174000.0,528300.0,211320.0,58700.0,97833.33,3,No
+HR-3259,Tanvi Iyer,Female,23,Post-Graduate,Operations & Logistics,Supply Chain Exec,Bengaluru,Hybrid,1.6,1,Band 2 (₹7L – ₹13L),753000.0,338850.0,135540.0,60240.0,62750.0,3,No
+HR-3260,Divya Joshi,Female,24,B.Tech / M.Tech,Sales & Revenue,Business Dev Lead,Hyderabad,Remote,1.9,1,Band 2 (₹7L – ₹13L),841000.0,378450.0,151380.0,42050.0,70083.33,4,No
+HR-3261,Rahul Nair,Male,24,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Delhi NCR,Remote,0.6,0,Band 2 (₹7L – ₹13L),931000.0,418950.0,167580.0,74480.0,77583.33,2,No
+HR-3262,Kunal Verma,Male,28,MBA,Operations & Logistics,Procurement Lead,Bengaluru,Onsite,1.7,1,Band 2 (₹7L – ₹13L),710000.0,319500.0,127800.0,106500.0,59166.67,4,No
+HR-3263,Meera Rao,Female,24,Graduate,Operations & Logistics,Process Manager,Hyderabad,Hybrid,1.3,0,Band 2 (₹7L – ₹13L),727000.0,327150.0,130860.0,58160.0,60583.33,2,No
+HR-3264,Nikhil Reddy,Male,24,Post-Graduate,Operations & Logistics,Procurement Lead,Chennai,Remote,2.8,1,Band 2 (₹7L – ₹13L),923000.0,415350.0,166140.0,73840.0,76916.67,5,No
+HR-3265,Shreya Reddy,Female,25,Graduate,Operations & Logistics,Operations Analyst,Bengaluru,Hybrid,0.9,0,Band 1 (< ₹7L),631000.0,283950.0,113580.0,50480.0,52583.33,2,No
+HR-3266,Yash Verma,Male,32,B.Tech / M.Tech,Operations & Logistics,Operations Analyst,Bengaluru,Onsite,8.3,2,Band 2 (₹7L – ₹13L),1267000.0,570150.0,228060.0,101360.0,105583.33,3,No
+HR-3267,Rohan Reddy,Male,26,Graduate,Operations & Logistics,Procurement Lead,Hyderabad,Remote,0.6,0,Band 2 (₹7L – ₹13L),706000.0,317700.0,127080.0,56480.0,58833.33,4,No
+HR-3268,Nandini Verma,Female,39,Graduate,Sales & Revenue,Sales Executive,Delhi NCR,Remote,16.0,5,Band 3 (₹13L – ₹20L),1791000.0,805950.0,322380.0,268650.0,149250.0,2,No
+HR-3269,Deepak Nair,Male,38,Graduate,Customer Success,Support Associate,Mumbai,Onsite,11.0,4,Band 2 (₹7L – ₹13L),957000.0,430650.0,172260.0,76560.0,79750.0,3,Yes
+HR-3270,Siddharth Das,Male,30,B.Tech / M.Tech,Operations & Logistics,Procurement Lead,Delhi NCR,Onsite,5.2,3,Band 2 (₹7L – ₹13L),962000.0,432900.0,173160.0,115440.0,80166.67,2,No
+HR-3271,Rohan Bansal,Male,39,MBA,Customer Success,Support Associate,Mumbai,Onsite,16.0,1,Band 2 (₹7L – ₹13L),1052000.0,473400.0,189360.0,126240.0,87666.67,4,No
+HR-3272,Meera Verma,Female,25,Graduate,Customer Success,Client Onboarding Spec,Mumbai,Hybrid,2.0,0,Band 1 (< ₹7L),614000.0,276300.0,110520.0,73680.0,51166.67,4,No
+HR-3273,Karthik Bansal,Male,26,Post-Graduate,Engineering & IT,Senior Developer,Bengaluru,Hybrid,1.0,0,Band 2 (₹7L – ₹13L),1127000.0,507150.0,202860.0,135240.0,93916.67,3,No
+HR-3274,Pallavi Verma,Female,32,MBA,Sales & Revenue,Sales Executive,Pune,Hybrid,6.3,0,Band 2 (₹7L – ₹13L),1258000.0,566100.0,226440.0,150960.0,104833.33,5,No
+HR-3275,Riya Sharma,Female,34,B.Tech / M.Tech,Human Resources,HRBP,Hyderabad,Hybrid,9.8,4,Band 2 (₹7L – ₹13L),1245000.0,560250.0,224100.0,62250.0,103750.0,2,No
+HR-3276,Pranav Malhotra,Male,22,Graduate,Human Resources,Talent Acquisition Lead,Chennai,Onsite,0.6,0,Band 2 (₹7L – ₹13L),714000.0,321300.0,128520.0,35700.0,59500.0,5,No
+HR-3277,Rahul Joshi,Male,28,B.Tech / M.Tech,Engineering & IT,Cloud Architect,Pune,Remote,1.9,0,Band 3 (₹13L – ₹20L),1321000.0,594450.0,237780.0,105680.0,110083.33,5,No
+HR-3278,Riya Patel,Female,29,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Mumbai,Remote,2.4,2,Band 2 (₹7L – ₹13L),945000.0,425250.0,170100.0,75600.0,78750.0,3,No
+HR-3279,Aarav Kulkarni,Male,26,MBA,Finance & Audit,Internal Auditor,Hyderabad,Remote,2.1,2,Band 2 (₹7L – ₹13L),935000.0,420750.0,168300.0,74800.0,77916.67,2,Yes
+HR-3280,Aarav Nair,Male,28,Graduate,Engineering & IT,Data Analyst,Pune,Onsite,4.2,2,Band 3 (₹13L – ₹20L),1597000.0,718650.0,287460.0,191640.0,133083.33,2,No
+HR-3281,Pallavi Sharma,Female,29,Graduate,Operations & Logistics,Procurement Lead,Chennai,Hybrid,2.0,2,Band 2 (₹7L – ₹13L),800000.0,360000.0,144000.0,96000.0,66666.67,4,No
+HR-3282,Pranav Das,Male,29,Graduate,Customer Success,Support Associate,Hyderabad,Hybrid,3.5,2,Band 1 (< ₹7L),697000.0,313650.0,125460.0,55760.0,58083.33,3,Yes
+HR-3283,Rahul Iyer,Male,30,Graduate,Human Resources,Compensation Specialist,Bengaluru,Hybrid,5.3,1,Band 2 (₹7L – ₹13L),908000.0,408600.0,163440.0,108960.0,75666.67,3,No
+HR-3284,Rohan Malhotra,Male,32,B.Tech / M.Tech,Sales & Revenue,Regional Manager,Pune,Hybrid,7.1,2,Band 3 (₹13L – ₹20L),1374000.0,618300.0,247320.0,68700.0,114500.0,4,Yes
+HR-3285,Simran Das,Female,28,Post-Graduate,Operations & Logistics,Operations Analyst,Pune,Onsite,1.0,1,Band 2 (₹7L – ₹13L),768000.0,345600.0,138240.0,61440.0,64000.0,3,No
+HR-3286,Simran Menon,Female,28,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Pune,Remote,2.6,2,Band 2 (₹7L – ₹13L),999000.0,449550.0,179820.0,119880.0,83250.0,4,No
+HR-3287,Sneha Chopra,Female,27,Post-Graduate,Engineering & IT,Senior Developer,Mumbai,Onsite,1.9,1,Band 3 (₹13L – ₹20L),1326000.0,596700.0,238680.0,106080.0,110500.0,4,No
+HR-3288,Pallavi Chopra,Female,26,Post-Graduate,Engineering & IT,Senior Developer,Delhi NCR,Remote,1.5,1,Band 3 (₹13L – ₹20L),1350000.0,607500.0,243000.0,108000.0,112500.0,4,No
+HR-3289,Aditya Nair,Male,31,Graduate,Operations & Logistics,Procurement Lead,Pune,Onsite,4.2,4,Band 2 (₹7L – ₹13L),986000.0,443700.0,177480.0,78880.0,82166.67,4,No
+HR-3290,Harsh Sinha,Male,27,Graduate,Finance & Audit,Financial Analyst,Delhi NCR,Onsite,3.0,2,Band 2 (₹7L – ₹13L),1075000.0,483750.0,193500.0,86000.0,89583.33,4,No
+HR-3291,Swati Chopra,Female,26,Graduate,Engineering & IT,Software Engineer,Bengaluru,Hybrid,0.9,0,Band 3 (₹13L – ₹20L),1315000.0,591750.0,236700.0,105200.0,109583.33,2,No
+HR-3292,Komal Gupta,Female,31,Graduate,Operations & Logistics,Procurement Lead,Bengaluru,Hybrid,7.7,1,Band 2 (₹7L – ₹13L),1128000.0,507600.0,203040.0,90240.0,94000.0,2,No
+HR-3293,Nikhil Sharma,Male,27,Graduate,Engineering & IT,Senior Developer,Hyderabad,Onsite,2.0,2,Band 2 (₹7L – ₹13L),1280000.0,576000.0,230400.0,153600.0,106666.67,4,No
+HR-3294,Shreya Rao,Female,41,Graduate,Engineering & IT,Software Engineer,Mumbai,Onsite,14.5,6,Band 4 (₹20L+),2330000.0,1048500.0,419400.0,186400.0,194166.67,3,No
+HR-3295,Sneha Menon,Female,28,MBA,Operations & Logistics,Procurement Lead,Delhi NCR,Hybrid,3.6,0,Band 2 (₹7L – ₹13L),914000.0,411300.0,164520.0,109680.0,76166.67,3,No
+HR-3296,Ananya Reddy,Female,25,B.Tech / M.Tech,Engineering & IT,Senior Developer,Mumbai,Remote,3.2,2,Band 3 (₹13L – ₹20L),1493000.0,671850.0,268740.0,119440.0,124416.67,4,No
+HR-3297,Meera Sinha,Female,27,Graduate,Sales & Revenue,Regional Manager,Bengaluru,Onsite,2.0,1,Band 2 (₹7L – ₹13L),1028000.0,462600.0,185040.0,123360.0,85666.67,4,No
+HR-3298,Pranav Sharma,Male,28,MBA,Operations & Logistics,Supply Chain Exec,Delhi NCR,Onsite,6.0,3,Band 2 (₹7L – ₹13L),1037000.0,466650.0,186660.0,82960.0,86416.67,3,No
+HR-3299,Priya Chopra,Female,24,Graduate,Engineering & IT,Data Analyst,Chennai,Onsite,2.3,0,Band 2 (₹7L – ₹13L),1198000.0,539100.0,215640.0,95840.0,99833.33,4,Yes
+HR-3300,Tarun Iyer,Male,32,Graduate,Human Resources,HRBP,Hyderabad,Onsite,7.2,2,Band 2 (₹7L – ₹13L),1146000.0,515700.0,206280.0,137520.0,95500.0,5,No
+HR-3301,Gaurav Verma,Male,42,Post-Graduate,Human Resources,Talent Acquisition Lead,Pune,Hybrid,15.6,4,Band 3 (₹13L – ₹20L),1478000.0,665100.0,266040.0,118240.0,123166.67,4,No
+HR-3302,Yash Patel,Male,23,Graduate,Sales & Revenue,Enterprise Account Mgr,Hyderabad,Onsite,0.8,0,Band 2 (₹7L – ₹13L),884000.0,397800.0,159120.0,44200.0,73666.67,4,No
+HR-3303,Gaurav Singh,Male,24,MBA,Customer Success,Client Onboarding Spec,Mumbai,Hybrid,0.7,0,Band 1 (< ₹7L),492000.0,221400.0,88560.0,39360.0,41000.0,5,No
+HR-3304,Pranav Das,Male,26,MBA,Engineering & IT,Data Analyst,Bengaluru,Remote,1.1,0,Band 2 (₹7L – ₹13L),1205000.0,542250.0,216900.0,144600.0,100416.67,5,No
+HR-3305,Manish Singh,Male,26,MBA,Customer Success,Support Team Lead,Mumbai,Hybrid,2.3,2,Band 1 (< ₹7L),611000.0,274950.0,109980.0,73320.0,50916.67,5,No
+HR-3306,Abhishek Nair,Male,29,Graduate,Human Resources,HR Generalist,Mumbai,Hybrid,2.0,1,Band 2 (₹7L – ₹13L),734000.0,330300.0,132120.0,110100.0,61166.67,4,No
+HR-3307,Neha Malhotra,Female,27,MBA,Finance & Audit,Internal Auditor,Bengaluru,Remote,3.8,2,Band 2 (₹7L – ₹13L),1068000.0,480600.0,192240.0,53400.0,89000.0,3,No
+HR-3308,Rohan Mehta,Male,26,MBA,Sales & Revenue,Regional Manager,Bengaluru,Remote,3.2,0,Band 2 (₹7L – ₹13L),1001000.0,450450.0,180180.0,80080.0,83416.67,4,No
+HR-3309,Komal Nair,Female,26,Graduate,Sales & Revenue,Regional Manager,Hyderabad,Hybrid,2.6,2,Band 2 (₹7L – ₹13L),960000.0,432000.0,172800.0,48000.0,80000.0,4,No
+HR-3310,Neha Chopra,Female,31,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Hyderabad,Onsite,9.5,4,Band 3 (₹13L – ₹20L),1502000.0,675900.0,270360.0,75100.0,125166.67,5,No
+HR-3311,Kunal Patel,Male,26,MBA,Engineering & IT,Senior Developer,Mumbai,Remote,1.8,1,Band 2 (₹7L – ₹13L),1148000.0,516600.0,206640.0,91840.0,95666.67,4,No
+HR-3312,Neha Mehta,Female,27,B.Tech / M.Tech,Engineering & IT,Senior Developer,Bengaluru,Hybrid,2.7,2,Band 3 (₹13L – ₹20L),1419000.0,638550.0,255420.0,212850.0,118250.0,5,Yes
+HR-3313,Riya Patel,Female,27,Post-Graduate,Engineering & IT,Cloud Architect,Pune,Hybrid,4.9,3,Band 3 (₹13L – ₹20L),1404000.0,631800.0,252720.0,112320.0,117000.0,4,No
+HR-3314,Kavita Nair,Female,29,Graduate,Human Resources,HR Generalist,Pune,Onsite,2.6,2,Band 2 (₹7L – ₹13L),893000.0,401850.0,160740.0,107160.0,74416.67,3,No
+HR-3315,Nikhil Chopra,Male,30,Graduate,Engineering & IT,Senior Developer,Hyderabad,Onsite,6.7,6,Band 3 (₹13L – ₹20L),1618000.0,728100.0,291240.0,194160.0,134833.33,3,No
+HR-3316,Sneha Kulkarni,Female,24,Graduate,Finance & Audit,Internal Auditor,Chennai,Onsite,1.4,1,Band 2 (₹7L – ₹13L),870000.0,391500.0,156600.0,104400.0,72500.0,3,No
+HR-3317,Abhishek Mehta,Male,24,B.Tech / M.Tech,Finance & Audit,Financial Analyst,Hyderabad,Onsite,1.9,0,Band 2 (₹7L – ₹13L),906000.0,407700.0,163080.0,45300.0,75500.0,4,No
+HR-3318,Vikram Joshi,Male,28,Graduate,Engineering & IT,Senior Developer,Chennai,Hybrid,3.7,3,Band 3 (₹13L – ₹20L),1479000.0,665550.0,266220.0,118320.0,123250.0,3,No
+HR-3319,Riya Verma,Female,39,Graduate,Sales & Revenue,Regional Manager,Delhi NCR,Hybrid,16.0,2,Band 3 (₹13L – ₹20L),1911000.0,859950.0,343980.0,229320.0,159250.0,5,No
+HR-3320,Ananya Chopra,Female,27,Post-Graduate,Sales & Revenue,Sales Executive,Mumbai,Onsite,4.8,4,Band 2 (₹7L – ₹13L),1106000.0,497700.0,199080.0,132720.0,92166.67,3,No
+HR-3321,Harsh Das,Male,26,B.Tech / M.Tech,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Hybrid,4.3,1,Band 2 (₹7L – ₹13L),1153000.0,518850.0,207540.0,92240.0,96083.33,5,No
+HR-3322,Ritika Nair,Female,28,B.Tech / M.Tech,Human Resources,HR Generalist,Delhi NCR,Hybrid,1.7,0,Band 2 (₹7L – ₹13L),751000.0,337950.0,135180.0,60080.0,62583.33,5,No
+HR-3323,Kavita Reddy,Female,25,Graduate,Operations & Logistics,Operations Analyst,Chennai,Remote,3.4,2,Band 2 (₹7L – ₹13L),891000.0,400950.0,160380.0,71280.0,74250.0,4,No
+HR-3324,Harsh Sinha,Male,29,MBA,Sales & Revenue,Business Dev Lead,Bengaluru,Hybrid,3.9,0,Band 2 (₹7L – ₹13L),1177000.0,529650.0,211860.0,141240.0,98083.33,5,No
+HR-3325,Shreya Nair,Female,26,MBA,Human Resources,HR Generalist,Bengaluru,Onsite,0.6,0,Band 2 (₹7L – ₹13L),718000.0,323100.0,129240.0,57440.0,59833.33,4,No
+HR-3326,Pooja Nair,Female,33,Post-Graduate,Human Resources,Talent Acquisition Lead,Hyderabad,Onsite,7.4,5,Band 2 (₹7L – ₹13L),1034000.0,465300.0,186120.0,124080.0,86166.67,5,Yes
+HR-3327,Divya Das,Female,32,Graduate,Customer Success,Support Associate,Bengaluru,Hybrid,8.3,4,Band 2 (₹7L – ₹13L),794000.0,357300.0,142920.0,63520.0,66166.67,4,No
+HR-3328,Harsh Chopra,Male,24,Graduate,Human Resources,Talent Acquisition Lead,Mumbai,Hybrid,1.7,0,Band 2 (₹7L – ₹13L),850000.0,382500.0,153000.0,68000.0,70833.33,3,No
+HR-3329,Simran Reddy,Female,25,Post-Graduate,Human Resources,HR Generalist,Mumbai,Onsite,1.3,0,Band 2 (₹7L – ₹13L),737000.0,331650.0,132660.0,58960.0,61416.67,3,No
+HR-3330,Varun Malhotra,Male,26,Post-Graduate,Operations & Logistics,Procurement Lead,Mumbai,Onsite,2.6,0,Band 2 (₹7L – ₹13L),759000.0,341550.0,136620.0,113850.0,63250.0,3,No
+HR-3331,Sakshi Reddy,Female,24,Graduate,Engineering & IT,Data Analyst,Bengaluru,Hybrid,1.9,0,Band 2 (₹7L – ₹13L),1121000.0,504450.0,201780.0,134520.0,93416.67,3,No
+HR-3332,Aditya Singh,Male,31,Graduate,Customer Success,Support Team Lead,Bengaluru,Onsite,8.0,6,Band 2 (₹7L – ₹13L),837000.0,376650.0,150660.0,125550.0,69750.0,3,No
+HR-3333,Aarav Gupta,Male,42,MBA,Sales & Revenue,Sales Executive,Delhi NCR,Hybrid,16.0,6,Band 3 (₹13L – ₹20L),1884000.0,847800.0,339120.0,226080.0,157000.0,5,No
+HR-3334,Deepak Nair,Male,28,MBA,Engineering & IT,Senior Developer,Bengaluru,Hybrid,2.6,0,Band 3 (₹13L – ₹20L),1448000.0,651600.0,260640.0,217200.0,120666.67,3,Yes
+HR-3335,Simran Kulkarni,Female,29,Graduate,Operations & Logistics,Supply Chain Exec,Hyderabad,Remote,2.3,2,Band 2 (₹7L – ₹13L),788000.0,354600.0,141840.0,63040.0,65666.67,4,No
+HR-3336,Simran Das,Female,26,MBA,Customer Success,Client Onboarding Spec,Hyderabad,Hybrid,3.2,0,Band 1 (< ₹7L),615000.0,276750.0,110700.0,30750.0,51250.0,3,No
+HR-3337,Swati Kulkarni,Female,31,MBA,Human Resources,Compensation Specialist,Hyderabad,Onsite,8.2,3,Band 2 (₹7L – ₹13L),1125000.0,506250.0,202500.0,56250.0,93750.0,2,Yes
+HR-3338,Komal Singh,Female,27,Graduate,Engineering & IT,Senior Developer,Pune,Onsite,1.9,0,Band 3 (₹13L – ₹20L),1358000.0,611100.0,244440.0,162960.0,113166.67,3,No
+HR-3339,Siddharth Sinha,Male,27,Graduate,Operations & Logistics,Procurement Lead,Bengaluru,Onsite,3.8,3,Band 2 (₹7L – ₹13L),890000.0,400500.0,160200.0,44500.0,74166.67,4,No
+HR-3340,Pallavi Gupta,Female,23,Graduate,Customer Success,Support Associate,Bengaluru,Onsite,1.3,0,Band 1 (< ₹7L),574000.0,258300.0,103320.0,68880.0,47833.33,3,No
+HR-3341,Meera Sharma,Female,29,B.Tech / M.Tech,Customer Success,Support Associate,Hyderabad,Onsite,7.4,0,Band 2 (₹7L – ₹13L),759000.0,341550.0,136620.0,113850.0,63250.0,4,No
+HR-3342,Rohan Singh,Male,27,B.Tech / M.Tech,Finance & Audit,Senior Accountant,Bengaluru,Remote,2.1,0,Band 2 (₹7L – ₹13L),1068000.0,480600.0,192240.0,128160.0,89000.0,3,No
+HR-3343,Riya Sharma,Female,30,Graduate,Engineering & IT,Data Analyst,Bengaluru,Onsite,8.3,2,Band 3 (₹13L – ₹20L),1822000.0,819900.0,327960.0,145760.0,151833.33,4,Yes
+HR-3344,Neha Bansal,Female,30,Graduate,Engineering & IT,Senior Developer,Mumbai,Hybrid,3.0,0,Band 2 (₹7L – ₹13L),1239000.0,557550.0,223020.0,148680.0,103250.0,5,Yes
+HR-3345,Pooja Reddy,Female,41,B.Tech / M.Tech,Human Resources,Compensation Specialist,Delhi NCR,Hybrid,16.0,5,Band 3 (₹13L – ₹20L),1413000.0,635850.0,254340.0,70650.0,117750.0,3,No
+HR-3346,Pooja Iyer,Female,26,Graduate,Engineering & IT,Software Engineer,Delhi NCR,Hybrid,3.4,2,Band 3 (₹13L – ₹20L),1521000.0,684450.0,273780.0,121680.0,126750.0,4,No
+HR-3347,Harsh Reddy,Male,23,Graduate,Engineering & IT,Software Engineer,Delhi NCR,Hybrid,1.5,1,Band 2 (₹7L – ₹13L),1247000.0,561150.0,224460.0,149640.0,103916.67,3,No
+HR-3348,Deepak Malhotra,Male,30,Post-Graduate,Operations & Logistics,Procurement Lead,Mumbai,Onsite,6.5,0,Band 2 (₹7L – ₹13L),973000.0,437850.0,175140.0,116760.0,81083.33,3,No
+HR-3349,Vikram Malhotra,Male,28,MBA,Finance & Audit,Finance Controller,Delhi NCR,Remote,6.7,3,Band 3 (₹13L – ₹20L),1441000.0,648450.0,259380.0,115280.0,120083.33,2,Yes
+HR-3350,Pooja Rao,Female,25,Post-Graduate,Finance & Audit,Financial Analyst,Bengaluru,Onsite,3.4,3,Band 2 (₹7L – ₹13L),1058000.0,476100.0,190440.0,84640.0,88166.67,4,No
+HR-3351,Aditya Sharma,Male,23,MBA,Human Resources,Compensation Specialist,Delhi NCR,Hybrid,1.0,0,Band 2 (₹7L – ₹13L),770000.0,346500.0,138600.0,38500.0,64166.67,4,No
+HR-3352,Abhishek Malhotra,Male,27,Graduate,Operations & Logistics,Process Manager,Pune,Hybrid,1.5,1,Band 1 (< ₹7L),665000.0,299250.0,119700.0,53200.0,55416.67,4,No
+HR-3353,Swati Malhotra,Female,28,Post-Graduate,Finance & Audit,Senior Accountant,Delhi NCR,Remote,1.6,0,Band 2 (₹7L – ₹13L),1076000.0,484200.0,193680.0,129120.0,89666.67,3,No
+HR-3354,Divya Rao,Female,22,Post-Graduate,Operations & Logistics,Operations Analyst,Bengaluru,Hybrid,0.8,0,Band 1 (< ₹7L),642000.0,288900.0,115560.0,51360.0,53500.0,4,No
+HR-3355,Simran Patel,Female,27,MBA,Sales & Revenue,Regional Manager,Delhi NCR,Onsite,3.4,0,Band 2 (₹7L – ₹13L),972000.0,437400.0,174960.0,48600.0,81000.0,4,No
+HR-3356,Kunal Rao,Male,26,B.Tech / M.Tech,Human Resources,HR Generalist,Delhi NCR,Onsite,2.2,0,Band 2 (₹7L – ₹13L),769000.0,346050.0,138420.0,61520.0,64083.33,4,No
+HR-3357,Aarav Bansal,Male,31,Post-Graduate,Finance & Audit,Financial Analyst,Pune,Hybrid,7.3,4,Band 3 (₹13L – ₹20L),1449000.0,652050.0,260820.0,115920.0,120750.0,3,No
+HR-3358,Riya Bansal,Female,34,MBA,Sales & Revenue,Sales Executive,Delhi NCR,Remote,7.3,6,Band 3 (₹13L – ₹20L),1343000.0,604350.0,241740.0,161160.0,111916.67,3,No
+HR-3359,Sakshi Kulkarni,Female,27,B.Tech / M.Tech,Engineering & IT,Data Analyst,Pune,Hybrid,1.5,1,Band 2 (₹7L – ₹13L),1168000.0,525600.0,210240.0,93440.0,97333.33,2,No
+HR-3360,Pooja Singh,Female,27,MBA,Finance & Audit,Senior Accountant,Mumbai,Onsite,5.6,4,Band 3 (₹13L – ₹20L),1300000.0,585000.0,234000.0,104000.0,108333.33,5,No
+HR-3361,Karthik Nair,Male,24,Graduate,Finance & Audit,Senior Accountant,Chennai,Hybrid,2.0,0,Band 2 (₹7L – ₹13L),892000.0,401400.0,160560.0,71360.0,74333.33,5,No
+HR-3362,Tanvi Chopra,Female,31,Post-Graduate,Human Resources,Compensation Specialist,Pune,Onsite,4.5,1,Band 2 (₹7L – ₹13L),907000.0,408150.0,163260.0,108840.0,75583.33,5,No
+HR-3363,Karthik Menon,Male,27,Graduate,Engineering & IT,Senior Developer,Hyderabad,Onsite,2.2,0,Band 3 (₹13L – ₹20L),1303000.0,586350.0,234540.0,104240.0,108583.33,4,No
+HR-3364,Pranav Nair,Male,23,B.Tech / M.Tech,Customer Success,Support Team Lead,Delhi NCR,Onsite,1.4,1,Band 1 (< ₹7L),612000.0,275400.0,110160.0,73440.0,51000.0,2,No
+HR-3365,Siddharth Das,Male,26,Post-Graduate,Customer Success,Support Team Lead,Hyderabad,Hybrid,1.7,0,Band 1 (< ₹7L),611000.0,274950.0,109980.0,48880.0,50916.67,2,No
+HR-3366,Harsh Kulkarni,Male,30,Post-Graduate,Engineering & IT,Software Engineer,Bengaluru,Remote,7.0,4,Band 3 (₹13L – ₹20L),1704000.0,766800.0,306720.0,204480.0,142000.0,3,No
+HR-3367,Riya Malhotra,Female,31,Graduate,Human Resources,Talent Acquisition Lead,Bengaluru,Hybrid,7.9,0,Band 2 (₹7L – ₹13L),1042000.0,468900.0,187560.0,83360.0,86833.33,3,No
+HR-3368,Varun Gupta,Male,26,Graduate,Human Resources,HR Generalist,Mumbai,Onsite,4.9,3,Band 2 (₹7L – ₹13L),887000.0,399150.0,159660.0,106440.0,73916.67,4,No
+HR-3369,Tarun Singh,Male,28,Graduate,Sales & Revenue,Business Dev Lead,Mumbai,Hybrid,2.6,1,Band 2 (₹7L – ₹13L),1062000.0,477900.0,191160.0,127440.0,88500.0,3,No
+HR-3370,Harsh Nair,Male,38,MBA,Engineering & IT,Cloud Architect,Hyderabad,Onsite,14.6,3,Band 4 (₹20L+),2318000.0,1043100.0,417240.0,185440.0,193166.67,3,No
+HR-3371,Shreya Iyer,Female,28,Post-Graduate,Sales & Revenue,Business Dev Lead,Bengaluru,Hybrid,1.8,1,Band 2 (₹7L – ₹13L),910000.0,409500.0,163800.0,45500.0,75833.33,3,No
+HR-3372,Karthik Das,Male,32,MBA,Engineering & IT,QA Engineer,Mumbai,Hybrid,5.6,5,Band 3 (₹13L – ₹20L),1670000.0,751500.0,300600.0,200400.0,139166.67,4,Yes
+HR-3373,Komal Joshi,Female,27,B.Tech / M.Tech,Human Resources,HRBP,Chennai,Onsite,2.8,1,Band 2 (₹7L – ₹13L),744000.0,334800.0,133920.0,89280.0,62000.0,5,No
+HR-3374,Manish Joshi,Male,34,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Mumbai,Hybrid,11.2,1,Band 3 (₹13L – ₹20L),1568000.0,705600.0,282240.0,78400.0,130666.67,3,No
+HR-3375,Varun Bansal,Male,31,Graduate,Engineering & IT,QA Engineer,Mumbai,Onsite,8.8,6,Band 3 (₹13L – ₹20L),1986000.0,893700.0,357480.0,158880.0,165500.0,5,No
+HR-3376,Aditya Joshi,Male,27,Graduate,Finance & Audit,Financial Analyst,Pune,Hybrid,1.6,0,Band 2 (₹7L – ₹13L),1074000.0,483300.0,193320.0,85920.0,89500.0,5,No
+HR-3377,Karthik Verma,Male,33,B.Tech / M.Tech,Engineering & IT,QA Engineer,Delhi NCR,Remote,6.7,3,Band 3 (₹13L – ₹20L),1794000.0,807300.0,322920.0,89700.0,149500.0,5,No
+HR-3378,Tarun Malhotra,Male,30,Post-Graduate,Engineering & IT,Cloud Architect,Delhi NCR,Onsite,7.3,0,Band 3 (₹13L – ₹20L),1900000.0,855000.0,342000.0,285000.0,158333.33,5,No
+HR-3379,Aarav Reddy,Male,25,Post-Graduate,Sales & Revenue,Regional Manager,Mumbai,Hybrid,1.4,0,Band 2 (₹7L – ₹13L),816000.0,367200.0,146880.0,40800.0,68000.0,4,No
+HR-3380,Siddharth Malhotra,Male,23,Graduate,Sales & Revenue,Regional Manager,Bengaluru,Onsite,1.3,0,Band 2 (₹7L – ₹13L),762000.0,342900.0,137160.0,60960.0,63500.0,4,No
+HR-3381,Neha Nair,Female,30,B.Tech / M.Tech,Engineering & IT,Data Analyst,Mumbai,Hybrid,6.1,6,Band 3 (₹13L – ₹20L),1789000.0,805050.0,322020.0,143120.0,149083.33,4,No
+HR-3382,Varun Mehta,Male,29,Post-Graduate,Customer Success,Client Onboarding Spec,Mumbai,Hybrid,2.8,0,Band 1 (< ₹7L),654000.0,294300.0,117720.0,32700.0,54500.0,4,No
+HR-3383,Aarav Malhotra,Male,27,Post-Graduate,Engineering & IT,Cloud Architect,Mumbai,Hybrid,2.6,1,Band 2 (₹7L – ₹13L),1208000.0,543600.0,217440.0,96640.0,100666.67,4,No
+HR-3384,Kunal Sharma,Male,24,Graduate,Sales & Revenue,Regional Manager,Mumbai,Onsite,1.1,0,Band 2 (₹7L – ₹13L),806000.0,362700.0,145080.0,64480.0,67166.67,4,No
+HR-3385,Nandini Sharma,Female,29,Graduate,Finance & Audit,Internal Auditor,Bengaluru,Hybrid,2.8,0,Band 2 (₹7L – ₹13L),1188000.0,534600.0,213840.0,95040.0,99000.0,4,No
+HR-3386,Neha Bansal,Female,26,Post-Graduate,Sales & Revenue,Business Dev Lead,Pune,Hybrid,2.9,1,Band 2 (₹7L – ₹13L),1046000.0,470700.0,188280.0,125520.0,87166.67,4,No
+HR-3387,Meera Malhotra,Female,30,B.Tech / M.Tech,Sales & Revenue,Enterprise Account Mgr,Chennai,Onsite,4.4,0,Band 2 (₹7L – ₹13L),1037000.0,466650.0,186660.0,82960.0,86416.67,4,No
+HR-3388,Swati Mehta,Female,34,B.Tech / M.Tech,Customer Success,Client Onboarding Spec,Hyderabad,Hybrid,12.3,0,Band 2 (₹7L – ₹13L),1034000.0,465300.0,186120.0,82720.0,86166.67,3,No
+HR-3389,Pranav Menon,Male,26,Graduate,Engineering & IT,Software Engineer,Pune,Remote,4.8,0,Band 3 (₹13L – ₹20L),1659000.0,746550.0,298620.0,199080.0,138250.0,3,No
+HR-3390,Riya Menon,Female,27,Graduate,Sales & Revenue,Business Dev Lead,Mumbai,Hybrid,0.7,0,Band 2 (₹7L – ₹13L),723000.0,325350.0,130140.0,86760.0,60250.0,5,No
+HR-3391,Karthik Malhotra,Male,29,MBA,Customer Success,Support Team Lead,Delhi NCR,Hybrid,5.0,3,Band 2 (₹7L – ₹13L),715000.0,321750.0,128700.0,35750.0,59583.33,3,No
+HR-3392,Sakshi Mehta,Female,24,MBA,Sales & Revenue,Sales Executive,Delhi NCR,Onsite,2.1,0,Band 2 (₹7L – ₹13L),883000.0,397350.0,158940.0,70640.0,73583.33,4,No
+HR-3393,Tarun Singh,Male,32,Post-Graduate,Human Resources,Compensation Specialist,Hyderabad,Hybrid,6.4,0,Band 2 (₹7L – ₹13L),1066000.0,479700.0,191880.0,127920.0,88833.33,5,No
+HR-3394,Manish Verma,Male,38,Graduate,Finance & Audit,Internal Auditor,Delhi NCR,Onsite,16.0,6,Band 3 (₹13L – ₹20L),1953000.0,878850.0,351540.0,156240.0,162750.0,4,Yes
+HR-3395,Nikhil Singh,Male,32,MBA,Engineering & IT,QA Engineer,Bengaluru,Hybrid,7.4,0,Band 3 (₹13L – ₹20L),1820000.0,819000.0,327600.0,91000.0,151666.67,3,Yes
+HR-3396,Sneha Singh,Female,30,Graduate,Human Resources,Compensation Specialist,Bengaluru,Remote,3.1,0,Band 2 (₹7L – ₹13L),827000.0,372150.0,148860.0,124050.0,68916.67,4,No
+HR-3397,Rahul Chopra,Male,37,Graduate,Customer Success,Support Team Lead,Bengaluru,Hybrid,13.5,6,Band 2 (₹7L – ₹13L),1066000.0,479700.0,191880.0,85280.0,88833.33,2,No
+HR-3398,Gaurav Iyer,Male,27,Graduate,Sales & Revenue,Business Dev Lead,Chennai,Hybrid,4.8,1,Band 2 (₹7L – ₹13L),1017000.0,457650.0,183060.0,122040.0,84750.0,4,No
+HR-3399,Manish Joshi,Male,27,Post-Graduate,Finance & Audit,Senior Accountant,Pune,Remote,3.3,0,Band 2 (₹7L – ₹13L),1039000.0,467550.0,187020.0,83120.0,86583.33,3,No
+HR-3400,Siddharth Sinha,Male,24,Post-Graduate,Operations & Logistics,Supply Chain Exec,Bengaluru,Hybrid,2.9,0,Band 2 (₹7L – ₹13L),793000.0,356850.0,142740.0,63440.0,66083.33,4,No
+HR-3401,Shreya Sharma,Female,36,Graduate,Customer Success,Client Onboarding Spec,Mumbai,Onsite,13.4,0,Band 2 (₹7L – ₹13L),1005000.0,452250.0,180900.0,120600.0,83750.0,2,No
+HR-3402,Pallavi Patel,Female,31,Graduate,Sales & Revenue,Regional Manager,Bengaluru,Onsite,5.5,3,Band 2 (₹7L – ₹13L),1195000.0,537750.0,215100.0,143400.0,99583.33,4,No
+HR-3403,Siddharth Bansal,Male,27,MBA,Finance & Audit,Internal Auditor,Mumbai,Hybrid,2.6,2,Band 2 (₹7L – ₹13L),965000.0,434250.0,173700.0,144750.0,80416.67,5,No
+HR-3404,Meera Menon,Female,24,MBA,Engineering & IT,Software Engineer,Mumbai,Hybrid,2.2,1,Band 2 (₹7L – ₹13L),1152000.0,518400.0,207360.0,92160.0,96000.0,2,No
+HR-3405,Gaurav Patel,Male,32,Graduate,Sales & Revenue,Business Dev Lead,Pune,Hybrid,5.7,1,Band 2 (₹7L – ₹13L),1127000.0,507150.0,202860.0,135240.0,93916.67,3,No
+HR-3406,Siddharth Nair,Male,30,Post-Graduate,Engineering & IT,QA Engineer,Hyderabad,Onsite,7.2,4,Band 3 (₹13L – ₹20L),1837000.0,826650.0,330660.0,146960.0,153083.33,4,No
+HR-3407,Sakshi Malhotra,Female,38,Graduate,Human Resources,Talent Acquisition Lead,Delhi NCR,Onsite,13.0,3,Band 3 (₹13L – ₹20L),1384000.0,622800.0,249120.0,69200.0,115333.33,4,No
+HR-3408,Karthik Das,Male,36,Graduate,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Remote,14.7,6,Band 3 (₹13L – ₹20L),1824000.0,820800.0,328320.0,145920.0,152000.0,4,No
+HR-3409,Ananya Verma,Female,25,Graduate,Sales & Revenue,Regional Manager,Hyderabad,Hybrid,1.6,1,Band 2 (₹7L – ₹13L),877000.0,394650.0,157860.0,43850.0,73083.33,3,No
+HR-3410,Varun Das,Male,26,Graduate,Engineering & IT,Senior Developer,Hyderabad,Onsite,3.3,3,Band 2 (₹7L – ₹13L),1286000.0,578700.0,231480.0,64300.0,107166.67,3,Yes
+HR-3411,Vikram Kulkarni,Male,26,MBA,Sales & Revenue,Regional Manager,Delhi NCR,Onsite,2.0,0,Band 2 (₹7L – ₹13L),882000.0,396900.0,158760.0,105840.0,73500.0,5,No
+HR-3412,Tanvi Mehta,Female,25,MBA,Engineering & IT,Data Analyst,Bengaluru,Onsite,2.8,2,Band 3 (₹13L – ₹20L),1450000.0,652500.0,261000.0,174000.0,120833.33,3,No
+HR-3413,Aarav Sharma,Male,35,MBA,Engineering & IT,Software Engineer,Hyderabad,Onsite,8.8,3,Band 3 (₹13L – ₹20L),1842000.0,828900.0,331560.0,92100.0,153500.0,2,Yes
+HR-3414,Nandini Menon,Female,28,MBA,Operations & Logistics,Operations Analyst,Hyderabad,Onsite,2.6,2,Band 2 (₹7L – ₹13L),745000.0,335250.0,134100.0,89400.0,62083.33,5,Yes
+HR-3415,Varun Rao,Male,27,Graduate,Human Resources,HR Generalist,Hyderabad,Hybrid,3.7,0,Band 2 (₹7L – ₹13L),877000.0,394650.0,157860.0,105240.0,73083.33,3,No
+HR-3416,Manish Verma,Male,42,Graduate,Finance & Audit,Financial Analyst,Mumbai,Hybrid,16.0,6,Band 3 (₹13L – ₹20L),1878000.0,845100.0,338040.0,225360.0,156500.0,4,No
+HR-3417,Nikhil Gupta,Male,29,MBA,Engineering & IT,Data Analyst,Bengaluru,Remote,6.4,3,Band 3 (₹13L – ₹20L),1759000.0,791550.0,316620.0,87950.0,146583.33,5,No
+HR-3418,Karthik Menon,Male,39,Graduate,Sales & Revenue,Enterprise Account Mgr,Pune,Hybrid,15.2,5,Band 3 (₹13L – ₹20L),1790000.0,805500.0,322200.0,143200.0,149166.67,3,No
+HR-3419,Karthik Kulkarni,Male,37,MBA,Engineering & IT,QA Engineer,Bengaluru,Onsite,11.7,0,Band 4 (₹20L+),2272000.0,1022400.0,408960.0,181760.0,189333.33,5,No
+HR-3420,Deepak Das,Male,26,Graduate,Finance & Audit,Senior Accountant,Hyderabad,Onsite,4.9,0,Band 2 (₹7L – ₹13L),1190000.0,535500.0,214200.0,95200.0,99166.67,3,No
+HR-3421,Komal Joshi,Female,35,Post-Graduate,Engineering & IT,QA Engineer,Bengaluru,Hybrid,9.1,6,Band 4 (₹20L+),2061000.0,927450.0,370980.0,247320.0,171750.0,5,No
+HR-3422,Tarun Singh,Male,30,Post-Graduate,Engineering & IT,Data Analyst,Hyderabad,Remote,3.5,3,Band 3 (₹13L – ₹20L),1363000.0,613350.0,245340.0,204450.0,113583.33,5,No
+HR-3423,Tarun Mehta,Male,28,MBA,Finance & Audit,Senior Accountant,Mumbai,Onsite,3.0,3,Band 2 (₹7L – ₹13L),980000.0,441000.0,176400.0,117600.0,81666.67,4,No
+HR-3424,Vikram Patel,Male,31,Graduate,Operations & Logistics,Process Manager,Pune,Hybrid,4.8,4,Band 2 (₹7L – ₹13L),981000.0,441450.0,176580.0,49050.0,81750.0,3,No
+HR-3425,Riya Mehta,Female,31,Graduate,Finance & Audit,Senior Accountant,Hyderabad,Remote,4.2,2,Band 2 (₹7L – ₹13L),1249000.0,562050.0,224820.0,99920.0,104083.33,4,No
+HR-3426,Komal Bansal,Female,31,Graduate,Customer Success,Support Associate,Mumbai,Remote,4.2,2,Band 2 (₹7L – ₹13L),714000.0,321300.0,128520.0,35700.0,59500.0,2,No
+HR-3427,Abhishek Bansal,Male,36,B.Tech / M.Tech,Operations & Logistics,Supply Chain Exec,Hyderabad,Onsite,9.9,4,Band 2 (₹7L – ₹13L),1284000.0,577800.0,231120.0,64200.0,107000.0,5,No
+HR-3428,Komal Menon,Female,26,Post-Graduate,Sales & Revenue,Enterprise Account Mgr,Delhi NCR,Hybrid,3.4,2,Band 2 (₹7L – ₹13L),1013000.0,455850.0,182340.0,151950.0,84416.67,4,No
+HR-3429,Priya Menon,Female,26,Graduate,Engineering & IT,QA Engineer,Delhi NCR,Hybrid,2.0,1,Band 3 (₹13L – ₹20L),1335000.0,600750.0,240300.0,200250.0,111250.0,3,No
+HR-3430,Pranav Kulkarni,Male,40,Graduate,Engineering & IT,QA Engineer,Bengaluru,Onsite,16.0,3,Band 4 (₹20L+),2435000.0,1095750.0,438300.0,365250.0,202916.67,5,Yes
+HR-3431,Ritika Singh,Female,26,B.Tech / M.Tech,Human Resources,Talent Acquisition Lead,Bengaluru,Hybrid,3.8,0,Band 2 (₹7L – ₹13L),902000.0,405900.0,162360.0,72160.0,75166.67,4,No
+HR-3432,Sakshi Patel,Female,28,Graduate,Finance & Audit,Senior Accountant,Bengaluru,Hybrid,2.5,2,Band 2 (₹7L – ₹13L),1082000.0,486900.0,194760.0,86560.0,90166.67,4,No
+HR-3433,Pranav Mehta,Male,36,B.Tech / M.Tech,Customer Success,Support Associate,Pune,Onsite,9.7,0,Band 2 (₹7L – ₹13L),892000.0,401400.0,160560.0,71360.0,74333.33,3,No
+HR-3434,Vikram Verma,Male,30,MBA,Finance & Audit,Finance Controller,Chennai,Onsite,5.9,4,Band 2 (₹7L – ₹13L),1206000.0,542700.0,217080.0,96480.0,100500.0,3,No
+HR-3435,Yash Nair,Male,38,Graduate,Engineering & IT,Cloud Architect,Chennai,Hybrid,14.3,6,Band 4 (₹20L+),2554000.0,1149300.0,459720.0,306480.0,212833.33,4,No
+HR-3436,Harsh Bansal,Male,24,B.Tech / M.Tech,Finance & Audit,Finance Controller,Bengaluru,Hybrid,0.6,0,Band 2 (₹7L – ₹13L),940000.0,423000.0,169200.0,75200.0,78333.33,4,No
+HR-3437,Sneha Verma,Female,30,Post-Graduate,Engineering & IT,Senior Developer,Bengaluru,Remote,3.6,3,Band 3 (₹13L – ₹20L),1500000.0,675000.0,270000.0,180000.0,125000.0,4,No
+HR-3438,Yash Reddy,Male,24,Graduate,Sales & Revenue,Sales Executive,Delhi NCR,Onsite,0.7,0,Band 2 (₹7L – ₹13L),772000.0,347400.0,138960.0,61760.0,64333.33,2,No
+HR-3439,Aarav Sinha,Male,24,Post-Graduate,Engineering & IT,Senior Developer,Pune,Hybrid,0.6,0,Band 2 (₹7L – ₹13L),1144000.0,514800.0,205920.0,91520.0,95333.33,5,No
+HR-3440,Deepak Patel,Male,29,MBA,Customer Success,Support Team Lead,Delhi NCR,Hybrid,2.6,1,Band 1 (< ₹7L),595000.0,267750.0,107100.0,47600.0,49583.33,2,No
+HR-3441,Tarun Patel,Male,26,Graduate,Human Resources,Talent Acquisition Lead,Bengaluru,Onsite,1.6,1,Band 2 (₹7L – ₹13L),776000.0,349200.0,139680.0,38800.0,64666.67,3,No
+HR-3442,Divya Rao,Female,23,B.Tech / M.Tech,Human Resources,HR Generalist,Hyderabad,Hybrid,0.7,0,Band 1 (< ₹7L),682000.0,306900.0,122760.0,81840.0,56833.33,4,No
+HR-3443,Rohan Menon,Male,32,Graduate,Operations & Logistics,Operations Analyst,Hyderabad,Hybrid,6.2,6,Band 2 (₹7L – ₹13L),974000.0,438300.0,175320.0,146100.0,81166.67,4,No
+HR-3444,Nikhil Iyer,Male,28,MBA,Finance & Audit,Internal Auditor,Delhi NCR,Onsite,1.7,0,Band 2 (₹7L – ₹13L),1016000.0,457200.0,182880.0,81280.0,84666.67,3,No
+HR-3445,Aarav Reddy,Male,28,Post-Graduate,Customer Success,Support Team Lead,Pune,Hybrid,2.3,0,Band 1 (< ₹7L),592000.0,266400.0,106560.0,29600.0,49333.33,4,No
+HR-3446,Harsh Reddy,Male,27,B.Tech / M.Tech,Sales & Revenue,Enterprise Account Mgr,Bengaluru,Remote,3.2,3,Band 2 (₹7L – ₹13L),974000.0,438300.0,175320.0,116880.0,81166.67,3,No
+HR-3447,Gaurav Bansal,Male,30,Graduate,Engineering & IT,Cloud Architect,Chennai,Hybrid,3.3,1,Band 3 (₹13L – ₹20L),1417000.0,637650.0,255060.0,113360.0,118083.33,4,No
+HR-3448,Varun Rao,Male,25,Post-Graduate,Engineering & IT,Software Engineer,Delhi NCR,Hybrid,1.9,0,Band 3 (₹13L – ₹20L),1383000.0,622350.0,248940.0,207450.0,115250.0,4,No
+HR-3449,Nikhil Bansal,Male,41,Graduate,Sales & Revenue,Sales Executive,Chennai,Onsite,15.0,3,Band 3 (₹13L – ₹20L),1835000.0,825750.0,330300.0,146800.0,152916.67,3,No
+HR-3450,Sneha Menon,Female,31,B.Tech / M.Tech,Sales & Revenue,Sales Executive,Pune,Onsite,4.0,2,Band 2 (₹7L – ₹13L),1049000.0,472050.0,188820.0,157350.0,87416.67,5,No
